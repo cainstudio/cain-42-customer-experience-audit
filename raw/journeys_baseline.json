@@ -1,0 +1,649 @@
+[
+ {
+  "id": "JRN-PRICE-STAR",
+  "site": "cainstudio.online",
+  "journey": "Subscribe (starter) while signed out -> account step, not checkout",
+  "result": "PASS",
+  "detail": {
+   "click": "clicked",
+   "landed": "https://cainstudio.online/signup?next=%2Fpricing%3Fbuy%3Dstarter",
+   "errors": [],
+   "text": "One system, three sites\ncainstudio.online\nmcpgate.online\nclawx.click\nCAIN-42 is in Public Beta. Expect changes, and do not rely on it as your only control for a"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:31:36Z"
+ },
+ {
+  "id": "JRN-PRICE-FULL",
+  "site": "cainstudio.online",
+  "journey": "Subscribe (full) while signed out -> account step, not checkout",
+  "result": "PASS",
+  "detail": {
+   "click": "clicked",
+   "landed": "https://cainstudio.online/signup?next=%2Fpricing%3Fbuy%3Dfull",
+   "errors": [],
+   "text": "One system, three sites\ncainstudio.online\nmcpgate.online\nclawx.click\nCAIN-42 is in Public Beta. Expect changes, and do not rely on it as your only control for a"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:31:42Z"
+ },
+ {
+  "id": "JRN-PRICE-FREE",
+  "site": "cainstudio.online",
+  "journey": "Create a free account CTA",
+  "result": "PASS",
+  "detail": {
+   "click": "clicked",
+   "landed": "https://cainstudio.online/signup"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:31:47Z"
+ },
+ {
+  "id": "JRN-PRICE-STAR",
+  "site": "mcpgate.online",
+  "journey": "Subscribe (starter) while signed out -> account step, not checkout",
+  "result": "PASS",
+  "detail": {
+   "click": "clicked",
+   "landed": "https://mcpgate.online/signup?next=%2Fpricing%3Fbuy%3Dstarter",
+   "errors": [],
+   "text": "One system, three sites\ncainstudio.online\nmcpgate.online\nclawx.click\nCAIN-42 is in Public Beta. Expect changes, and do not rely on it as your only control for a"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:31:53Z"
+ },
+ {
+  "id": "JRN-PRICE-FULL",
+  "site": "mcpgate.online",
+  "journey": "Subscribe (full) while signed out -> account step, not checkout",
+  "result": "PASS",
+  "detail": {
+   "click": "clicked",
+   "landed": "https://mcpgate.online/signup?next=%2Fpricing%3Fbuy%3Dfull",
+   "errors": [],
+   "text": "One system, three sites\ncainstudio.online\nmcpgate.online\nclawx.click\nCAIN-42 is in Public Beta. Expect changes, and do not rely on it as your only control for a"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:31:59Z"
+ },
+ {
+  "id": "JRN-PRICE-FREE",
+  "site": "mcpgate.online",
+  "journey": "Create a free account CTA",
+  "result": "PASS",
+  "detail": {
+   "click": "clicked",
+   "landed": "https://mcpgate.online/signup"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:04Z"
+ },
+ {
+  "id": "JRN-PRICE-LIC",
+  "site": "mcpgate.online",
+  "journey": "Self-hosted licence prices shown on MCPGate pricing",
+  "result": "FAIL",
+  "detail": {
+   "mentions_licence": false,
+   "has_499": false,
+   "has_199": false
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:06Z"
+ },
+ {
+  "id": "JRN-SIGNUP-VAL",
+  "site": "cainstudio.online",
+  "journey": "Signup form loads and rejects an empty submission",
+  "result": "PASS",
+  "detail": {
+   "page": {
+    "url": "https://cainstudio.online/signup",
+    "form": true,
+    "fields": [
+     "u",
+     "e",
+     "dn",
+     "pw"
+    ],
+    "puzzle_text": "puzzle",
+    "h1": "Create your account"
+   },
+   "after_empty_submit": {
+    "invalid": [],
+    "messages": [
+     "Username must be 3\u201324 characters: letters, numbers or underscores."
+    ],
+    "url": "https://cainstudio.online/signup"
+   },
+   "errors": []
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:13Z"
+ },
+ {
+  "id": "JRN-SIGNUP-HC",
+  "site": "cainstudio.online",
+  "journey": "Signup human check renders (not solved by the audit)",
+  "result": "PASS",
+  "detail": {
+   "challenge_ui": true,
+   "img": 0,
+   "puzzle_q": "New puzzle"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:13Z"
+ },
+ {
+  "id": "JRN-SIGNUP-VAL",
+  "site": "mcpgate.online",
+  "journey": "Signup form loads and rejects an empty submission",
+  "result": "PASS",
+  "detail": {
+   "page": {
+    "url": "https://mcpgate.online/signup",
+    "form": true,
+    "fields": [
+     "u",
+     "e",
+     "dn",
+     "pw"
+    ],
+    "puzzle_text": "puzzle",
+    "h1": "Create your account"
+   },
+   "after_empty_submit": {
+    "invalid": [],
+    "messages": [
+     "Username must be 3\u201324 characters: letters, numbers or underscores."
+    ],
+    "url": "https://mcpgate.online/signup"
+   },
+   "errors": []
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:19Z"
+ },
+ {
+  "id": "JRN-SIGNUP-HC",
+  "site": "mcpgate.online",
+  "journey": "Signup human check renders (not solved by the audit)",
+  "result": "PASS",
+  "detail": {
+   "challenge_ui": true,
+   "img": 0,
+   "puzzle_q": "New puzzle"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:19Z"
+ },
+ {
+  "id": "JRN-SIGNUP-VAL",
+  "site": "clawx.click",
+  "journey": "Signup form loads and rejects an empty submission",
+  "result": "PASS",
+  "detail": {
+   "page": {
+    "url": "https://clawx.click/signup",
+    "form": true,
+    "fields": [
+     "u",
+     "e",
+     "dn",
+     "pw"
+    ],
+    "puzzle_text": "puzzle",
+    "h1": "Create your account"
+   },
+   "after_empty_submit": {
+    "invalid": [],
+    "messages": [
+     "Username must be 3\u201324 characters: letters, numbers or underscores."
+    ],
+    "url": "https://clawx.click/signup"
+   },
+   "errors": []
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:25Z"
+ },
+ {
+  "id": "JRN-SIGNUP-HC",
+  "site": "clawx.click",
+  "journey": "Signup human check renders (not solved by the audit)",
+  "result": "PASS",
+  "detail": {
+   "challenge_ui": true,
+   "img": 0,
+   "puzzle_q": "New puzzle"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:25Z"
+ },
+ {
+  "id": "JRN-LOGIN-NEG",
+  "site": "cainstudio.online",
+  "journey": "Wrong-credential sign-in stays signed out with a visible message",
+  "result": "PASS",
+  "detail": {
+   "fill": "NO_FIELDS",
+   "messages": [
+    "Solve the human check to continue."
+   ],
+   "url": "https://cainstudio.online/login",
+   "errors": []
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:32Z"
+ },
+ {
+  "id": "JRN-FORGOT",
+  "site": "cainstudio.online",
+  "journey": "Forgot-password page explains how a customer recovers access",
+  "result": "PARTIAL",
+  "detail": {
+   "mentions_recovery_code": true,
+   "mentions_email": true,
+   "text": "One system, three sites\ncainstudio.online\nmcpgate.online\nclawx.click\nCAIN-42 is in Public Beta. Expect changes, and do not rely on it as your only control for anything critical. What beta means\nCAIN-42\nCAIN Studio\nPlatform\nEnforce\nDevelopers\nProof\nObservability\nEnterprise\nCompany\nFAQ\nSign in\nGet started\nReset your password\n\nWe'll send a reset link to your email address.\n\nEmail\nDrag the tiles into ascending order (smallest \u2192 largest).\n51\n58\n61\n41\n66\nDrag the tiles, or tap two to swap.\nNew puzzle\n"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:35Z"
+ },
+ {
+  "id": "JRN-FAQ-SEARCH",
+  "site": "cainstudio.online",
+  "journey": "FAQ search filters questions",
+  "result": "PASS",
+  "detail": {
+   "typed": "typed",
+   "visible_before": 99,
+   "visible_after": 11
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:38Z"
+ },
+ {
+  "id": "JRN-FAQ-SEARCH",
+  "site": "mcpgate.online",
+  "journey": "FAQ search filters questions",
+  "result": "PASS",
+  "detail": {
+   "typed": "typed",
+   "visible_before": 92,
+   "visible_after": 4
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:42Z"
+ },
+ {
+  "id": "JRN-404",
+  "site": "cainstudio.online",
+  "journey": "Unknown URL shows a branded 404 with a way home",
+  "result": "PASS",
+  "detail": {
+   "title": "404 | CAIN Trust Fabric",
+   "h1": "404",
+   "links": 131,
+   "home": true
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:44Z"
+ },
+ {
+  "id": "JRN-404",
+  "site": "mcpgate.online",
+  "journey": "Unknown URL shows a branded 404 with a way home",
+  "result": "PASS",
+  "detail": {
+   "title": "404 | CAIN Trust Fabric",
+   "h1": "404",
+   "links": 58,
+   "home": true
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:46Z"
+ },
+ {
+  "id": "JRN-404",
+  "site": "clawx.click",
+  "journey": "Unknown URL shows a branded 404 with a way home",
+  "result": "FAIL",
+  "detail": {
+   "title": "Error response",
+   "h1": "Error response",
+   "links": 0,
+   "home": false
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:32:48Z"
+ },
+ {
+  "id": "JRN-HISTORY",
+  "site": "cainstudio.online",
+  "journey": "Back/forward between home and pricing",
+  "result": "PASS",
+  "detail": {
+   "back": "https://cainstudio.online/",
+   "forward": "https://cainstudio.online/pricing"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:00Z"
+ },
+ {
+  "id": "JRN-XSITE",
+  "site": "cainstudio.online",
+  "journey": "Cross-site links to the other two sites",
+  "result": "PASS",
+  "detail": {
+   "strip": [
+    "https://cainstudio.online/",
+    "https://mcpgate.online/",
+    "https://clawx.click/"
+   ]
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:03Z"
+ },
+ {
+  "id": "JRN-XSITE",
+  "site": "mcpgate.online",
+  "journey": "Cross-site links to the other two sites",
+  "result": "PASS",
+  "detail": {
+   "strip": [
+    "https://cainstudio.online/",
+    "https://mcpgate.online/",
+    "https://clawx.click/"
+   ]
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:05Z"
+ },
+ {
+  "id": "JRN-XSITE",
+  "site": "clawx.click",
+  "journey": "Cross-site links to the other two sites",
+  "result": "PASS",
+  "detail": {
+   "strip": [
+    "https://cainstudio.online/",
+    "https://mcpgate.online/",
+    "https://clawx.click/"
+   ]
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:07Z"
+ },
+ {
+  "id": "JRN-XSITE-NAV",
+  "site": "cainstudio.online",
+  "journey": "Click through to mcpgate.online",
+  "result": "PASS",
+  "detail": {
+   "landed": "https://mcpgate.online/"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:15Z"
+ },
+ {
+  "id": "JRN-XSITE-NAV",
+  "site": "cainstudio.online",
+  "journey": "Click through to clawx.click",
+  "result": "PASS",
+  "detail": {
+   "landed": "https://clawx.click/"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:23Z"
+ },
+ {
+  "id": "JRN-BOOKDEMO",
+  "site": "cainstudio.online",
+  "journey": "Book-a-demo form validates; valid submission NOT sent (would contact the owner)",
+  "result": "PARTIAL",
+  "detail": {
+   "form": {
+    "form": true,
+    "action": null,
+    "method": "get",
+    "fields": [
+     "name*",
+     "email*",
+     "company*",
+     "role",
+     "team_size",
+     "interest",
+     "message",
+     "website",
+     "bd-submit"
+    ]
+   },
+   "invalid_on_empty": [
+    "name: Please fill out this field.",
+    "email: Please fill out this field.",
+    "company: Please fill out this field."
+   ],
+   "errors": []
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:28Z"
+ },
+ {
+  "id": "JRN-CHATBOT",
+  "site": "cainstudio.online",
+  "journey": "Help assistant answers a pricing question",
+  "result": "FAIL",
+  "detail": {
+   "widget": {
+    "found": true,
+    "label": "\u25b6 Ask CAIN"
+   },
+   "asked": "NO_INPUT",
+   "has_19_75": false,
+   "tail": "\nRefunds\nData processing (DPA)\nService levels\nCAIN Trust Fabric \u2014 CAIN Studio \u2014 hosted deployment. Operated by FIRME AI, 2021 Fillmore St \u00b7 San Francisco, CA 94115 \u00b7 United States of America . \u00a9 2026 FIRME AI. All rights reserved. Phone: 1-844-CAIN420.\nStatus\nsecurity.txt\nAPI reference\nLearn CAIN-42"
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:40Z"
+ },
+ {
+  "id": "A11Y-KEYBOARD",
+  "site": "cainstudio.online",
+  "journey": "Tab order starts with a skip link and focus is visibly styled",
+  "result": "PASS",
+  "detail": {
+   "skip_link_first": true,
+   "visible_focus": "8/8",
+   "seq": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "cainstudio.online",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "mcpgate.online",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "clawx.click",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "Auditors: verify CAIN-42 \u2192",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "\ud83c\udfdb\ufe0f\nVERIFICATION CENTER \u2192\nFron",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "\ud83d\udee1\ufe0f\nOPEN AUDITOR KIT 8.3.2 \u2192\nD",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "Download Offline Package (.zip",
+     "focus_visible_style": true
+    }
+   ]
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:44Z"
+ },
+ {
+  "id": "A11Y-KEYBOARD",
+  "site": "mcpgate.online",
+  "journey": "Tab order starts with a skip link and focus is visibly styled",
+  "result": "PASS",
+  "detail": {
+   "skip_link_first": true,
+   "visible_focus": "8/8",
+   "seq": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "cainstudio.online",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "mcpgate.online",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "clawx.click",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "Auditors: verify CAIN-42 \u2192",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "View Appraisal Evidence \u2192",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "CAIN-42\nMCPGate",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "How it works",
+     "focus_visible_style": true
+    }
+   ]
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:47Z"
+ },
+ {
+  "id": "A11Y-KEYBOARD",
+  "site": "clawx.click",
+  "journey": "Tab order starts with a skip link and focus is visibly styled",
+  "result": "PASS",
+  "detail": {
+   "skip_link_first": true,
+   "visible_focus": "8/8",
+   "seq": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "cainstudio.online",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "mcpgate.online",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "clawx.click",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "Auditors: verify CAIN-42 \u2192",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "View Appraisal Evidence \u2192",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "CAIN-42\nCLAWX",
+     "focus_visible_style": true
+    },
+    {
+     "tag": "A",
+     "text": "How it works",
+     "focus_visible_style": true
+    }
+   ]
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:49Z"
+ },
+ {
+  "id": "RESP-MOBILE-MENU",
+  "site": "cainstudio.online",
+  "journey": "Mobile (390px) menu opens and reveals navigation",
+  "result": "FAIL",
+  "detail": {
+   "toggle": true,
+   "label": "\ud83d\udcba Quick Validate (12s Cockpit",
+   "expanded": null,
+   "visible_nav_links_before": 3,
+   "visible_nav_links_after": 3,
+   "overflow_px": 0
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:54Z"
+ },
+ {
+  "id": "RESP-MOBILE-MENU",
+  "site": "mcpgate.online",
+  "journey": "Mobile (390px) menu opens and reveals navigation",
+  "result": "UNVERIFIED",
+  "detail": {
+   "toggle": false
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:33:57Z"
+ },
+ {
+  "id": "RESP-MOBILE-MENU",
+  "site": "clawx.click",
+  "journey": "Mobile (390px) menu opens and reveals navigation",
+  "result": "UNVERIFIED",
+  "detail": {
+   "toggle": false
+  },
+  "method": "live-browser",
+  "at": "2026-10-13T10:34:00Z"
+ }
+]

@@ -1,0 +1,326 @@
+{
+ "_rubric": "Journey score: PASS verified end to end live = 95; PASS with minor friction = 88; PARTIAL (works, a required step unverified or degraded) = 72; FAIL (a customer cannot complete it) = 55 (the prompt caps such a journey at D or below), and a failed or unverified critical journey means the site cannot be graded A (capped at 89 in grade.py); PASS on a signed-in journey means session -16 ran it live through the real UI with owner-authorized test accounts and its evidence file is in raw/ (read and secret-scanned by this session, not re-run); PASS_PEER = reported by a peer session without an evidence file here = 90 and keeps the grade PROVISIONAL; BLOCKED / UNVERIFIED = no score, counted against coverage. Scores are the audit's judgment on the evidence named in each row.",
+ "journeys": [
+  {
+   "id": "JRN-DISC-01",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": true,
+   "name": "Arrive, understand the product, navigate main menu and footer",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "raw/desktop_final_136.jsonl (133 pages 200 + 3 deliberate 404 probes; JS errors only on the archived evidence page, since fixed in 17136c87); raw/journeys_baseline.json JRN-XSITE*; menu pages /catalog /services /metrics /what-cain-does-not-do now HTML (deploy 20261013T111225Z, both instances)"
+  },
+  {
+   "id": "JRN-DISC-02",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": true,
+   "name": "Cross-site navigation between the three sites",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "raw/journeys_baseline.json JRN-XSITE, JRN-XSITE-NAV (click-through landed on mcpgate.online and clawx.click)"
+  },
+  {
+   "id": "JRN-DISC-03",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": false,
+   "name": "Recover from an unknown URL (404)",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "JRN-404 PASS on CS/MP; clawx branded 404 live after clawx-site restart (3/3 requests status 404, 'Page not found | CLAWX')"
+  },
+  {
+   "id": "JRN-EVAL-01",
+   "sites": [
+    "CS",
+    "MP"
+   ],
+   "critical": true,
+   "name": "Read pricing; prices consistent with billing",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "pricing page $0 / $19.75 / $49.75 matches GET /pricing JSON and the help assistant; limits and 'not available' list shown"
+  },
+  {
+   "id": "JRN-EVAL-02",
+   "sites": [
+    "CS",
+    "MP"
+   ],
+   "critical": false,
+   "name": "FAQ: find an answer, follow its links",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "faq_live_postdeploy.txt: 158 links probed live, all reach 200; search filters 99->11 (CS), 92->4 (MP)"
+  },
+  {
+   "id": "JRN-EVAL-03",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": false,
+   "name": "Ask the help assistant a pricing / cancellation / password question",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "chatbot answered $19.75/$49.75, cancellation + 7-day refund, recovery-code reset (live, headless Chrome)"
+  },
+  {
+   "id": "JRN-EVAL-04",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": true,
+   "name": "See CAIN decide on a real action without an account (/fabric/try)",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "raw/fabric_try_scenarios.txt: 20/20 scenarios match their stated expectation; deny scenarios blocked by the named stage; unknown never ALLOW; malformed body 400 after deploy"
+  },
+  {
+   "id": "JRN-ACT-01",
+   "sites": [
+    "CS"
+   ],
+   "critical": true,
+   "name": "Install the Python SDK and see it fail closed without a key",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "pip install --index-url https://cainstudio.online/simple cainstudio (0.6.1, sha256 matches .sha256 and index); guard raised ConfigurationError / AuthenticationError, guarded body never ran; try_demo() returned an enforced decision"
+  },
+  {
+   "id": "JRN-ACT-02",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": true,
+   "name": "Create an account (signup)",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "Session -16, owner-authorized accounts cxaudit1013_1..5: signup 5/5 through the real UI (form, puzzle, proof-of-work) on CS x1, MP x2, CX x2, 4.5-13.2 s each; API key + 10 recovery codes issued (raw/signedin_SUMMARY.md row 1; driver raw/peer16_drivers/signup.js; output not stored because it holds credentials). This session: validation and fail-closed without the human check."
+  },
+  {
+   "id": "JRN-ACT-03",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": true,
+   "name": "Sign in and use the dashboard",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "Session -16: sign in -> /dashboard -> all 16 console views -> sign out -> protected again: PASS on CS and MP desktop and MP 390 px (0 JS errors, 0 failed requests); clawx FAIL then FIXED live (e2f4bfa4). Account features + cross-account isolation 19/19. Files raw/signedin_console_*.json, raw/signedin_account_features_isolation.json."
+  },
+  {
+   "id": "JRN-ACT-04",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": true,
+   "name": "Verify email address after signup",
+   "status": "FAIL",
+   "score": 55,
+   "evidence": "/accounts/email-status: can_deliver=false, no SMTP configured; verification mail is written to logs, never delivered. Signup still works because REQUIRE_VERIFIED_LOGIN=false (memory 2026-10-13). Owner action: SMTP credentials."
+  },
+  {
+   "id": "JRN-REC-01",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": true,
+   "name": "Recover a forgotten password",
+   "status": "PARTIAL",
+   "score": 72,
+   "evidence": "Recovery-code reset 5/5 PASS (raw/signedin_recovery_code_reset.json): new password signs in, old refused, used and wrong codes refused. Email link cannot be delivered (no SMTP); the page says so up front (live). A customer who lost their codes has no self-service path."
+  },
+  {
+   "id": "JRN-BUY-01",
+   "sites": [
+    "CS",
+    "MP"
+   ],
+   "critical": true,
+   "name": "Subscribe to Professional / Enterprise",
+   "status": "PARTIAL",
+   "score": 72,
+   "evidence": "signed-out Subscribe goes to /signup?next=/pricing?buy=<tier> on both sites (verified). Checkout itself not exercised: no test account and no Stripe test-mode key (the live key is sk_live). Not exercised by session -16 either (checkout/upgrade/billing portal/cancellation UNVERIFIED)."
+  },
+  {
+   "id": "JRN-BUY-02",
+   "sites": [
+    "MP"
+   ],
+   "critical": false,
+   "name": "Buy a self-hosted licence ($499 bundle / $199 trio), as the FAQ and help assistant advertise",
+   "status": "FAIL",
+   "score": 55,
+   "evidence": "backend exists (/api/bundle/checkout, /bundle/order, signed deed) and Stripe is configured, but no live page starts the checkout; the only button is on the archived 2026-09-25 homepage. Owner decision: restore the button or stop advertising."
+  },
+  {
+   "id": "JRN-BUY-03",
+   "sites": [
+    "CS",
+    "MP"
+   ],
+   "critical": false,
+   "name": "Cancel a subscription / get a refund",
+   "status": "UNVERIFIED",
+   "score": null,
+   "evidence": "policy text verified (/refund, pricing page, assistant). Dashboard cancellation needs a paid test account."
+  },
+  {
+   "id": "JRN-LEAD-01",
+   "sites": [
+    "CS",
+    "CX"
+   ],
+   "critical": false,
+   "name": "Book a demo",
+   "status": "PARTIAL",
+   "score": 72,
+   "evidence": "form loads, required-field validation verified; a valid submission was NOT sent (it would message the owner). clawx /book-demo 302s to cainstudio.online/book-demo."
+  },
+  {
+   "id": "JRN-SUP-01",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": false,
+   "name": "Find support / report a problem",
+   "status": "PASS",
+   "score": 88,
+   "evidence": "footer: support@ mailto, phone, security.txt, /security#report on all pages; 404 and forgot-password pages link support. Email delivery to support@ not tested."
+  },
+  {
+   "id": "JRN-PROOF-01",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": false,
+   "name": "Download and verify published artifacts (wheels)",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "cainstudio 0.6.0/0.6.1 wheels: sha256 == .sha256 == pip index; zip integrity OK"
+  },
+  {
+   "id": "JRN-MOB-01",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": true,
+   "name": "Use the site on a phone (390px): menu, no overflow, nothing covered",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "menu opens on 3 sites and is now keyboard-operable (fix live); peer -16: 0/136 horizontal overflow, launcher no longer covers footer links (raw/mobile_390_*)"
+  },
+  {
+   "id": "JRN-PRODUCTS-01",
+   "sites": [
+    "MP"
+   ],
+   "critical": false,
+   "name": "Open an MCPGate product page and see its live status",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "peer -16: 17/17 product subdomains 302 to /products/<slug>, /health 200; Live-now panel 'reachable' after CSP fix (raw/mcpgate_sub_livenow_after_deploy.txt); unknown tool call DENIED -32042"
+  },
+  {
+   "id": "JRN-GOV-01",
+   "sites": [
+    "CS",
+    "MP"
+   ],
+   "critical": true,
+   "name": "Signed-in governance loop: action held, approved once, denied, kill switch, cross-tenant isolation",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "Session -16: 32/32 on cainstudio and on mcpgate: no/made-up key 401, action HELD, other tenant 404, agent self-approval 403, owner approves -> ALLOWED, single-use, changed payload not covered, deny blocks, signed record + integrity, kill switch on/off, revoked agent key refused. Files raw/signedin_governance_*.json. Advisory: a held action returns blocked:false with verdict REQUIRE_APPROVAL (see DEFECT O-14)."
+  },
+  {
+   "id": "JRN-AUD-01",
+   "sites": [
+    "CS",
+    "MP",
+    "CX"
+   ],
+   "critical": false,
+   "name": "Auditor: follow 'Auditors: verify CAIN-42' and check the published evidence yourself",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "Dogfood: one-paste command from /evidence/auditor-kit/latest/ -> VERDICT PASS_INTEGRITY, 56 checks, 2.5 s; without the trust anchor UNTRUSTED_SIGNING_KEY (exit 30); one byte changed -> FAIL_INTEGRITY (exit 10); Rekor check LOGGED_AND_CONSISTENT. All four as the page states."
+  },
+  {
+   "id": "JRN-TOOLS-01",
+   "sites": [
+    "CS",
+    "CX"
+   ],
+   "critical": false,
+   "name": "Try the interactive demo tools with their own samples (guard, budget, sandbox, scanner, VerifyGate, frontier lab, memory, insurance, context)",
+   "status": "PASS",
+   "score": 88,
+   "evidence": "Dogfood, every visible button on 29 tool pages clicked (raw/dogfood_tools*.json). Found and fixed: frontier-lab 404 on every 2nd request (76ae3db7, live, 10/10), budget demo exhausted/shared and DENY shown as error (bf461bcc, live), guard ALLOW at high risk (7930c4f0, live), 13 empty required sample fields (live). Scanner flags its 3 attack samples; VerifyGate returns a counterexample and 2 proofs. Friction left: frontier-lab uses alert() before a sandbox exists; insurance uses prompt()."
+  },
+  {
+   "id": "JRN-DEV-01",
+   "sites": [
+    "CS",
+    "MP"
+   ],
+   "critical": true,
+   "name": "Developer API experience: errors, status codes, OpenAPI, code samples",
+   "status": "PASS",
+   "score": 95,
+   "evidence": "Re-verified live 2026-10-19 by this auditor on cainstudio.online and mcpgate.online, 7/7 each (raw/dev01_live_2026-10-19_*.json): public OpenAPI 3.1 at /fabric/openapi.json; missing key -> 401 naming X-API-Key and the signup route; key sent as Authorization -> 401 saying to use X-API-Key; unknown /fabric route -> 404 with guidance; JSON without Content-Type accepted; 1.1 MB body -> 413 stating the 1 MiB cap; /quickstart 200. Earlier: Session -2c: DX-2C-01..07 found and fixed (59bfef00, live deploy 20261013T115708Z, verified on both instances): Bearer key hint, JSON without Content-Type, unknown /fabric route message, empty decision body 422, 1 MiB body cap, OpenAPI 401/403/429 + response schema, 404 service count. Quickstart curl flow, SDK guard/decide/async/CLI, MCP initialize/tools/list verified working."
+  },
+  {
+   "id": "JRN-KEY-01",
+   "sites": [
+    "CS",
+    "MP"
+   ],
+   "critical": false,
+   "name": "Rotate an API key without losing the plan or agent keys",
+   "status": "PASS",
+   "score": 88,
+   "evidence": "Session -16: FAIL then FIXED live (e8afc421): rotation had dropped the 7-day trial limits, orphaned agent keys and told the old key 402. After the fix: trial and limits kept, agent key works, old key 401 'This key was replaced by a newer one'. raw/signedin_key_rotation_BEFORE_fix.json, _after_fix.json."
+  },
+  {
+   "id": "JRN-CONSOLE-01",
+   "sites": [
+    "CS"
+   ],
+   "critical": false,
+   "name": "Use the console's controls: playground, key reveal, agents, kill switch, rule tests, webhook form",
+   "status": "PASS",
+   "score": 88,
+   "evidence": "Session -16: PASS with 2 defects fixed (ec9c3173; live on both instances, deploy/20261013T125216Z): a held action the owner created in the Playground could be neither approved nor denied; validation errors said only 'Request failed (422)'. raw/signedin_console_clickthrough_cainstudio.json. Not driven: guided tour steps 2-6, Team, Policy lab, Destinations, Settings controls."
+  }
+ ]
+}

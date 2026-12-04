@@ -1,0 +1,52 @@
+[
+ [
+  "before: tier/trial",
+  "full",
+  "2026-10-20T11:18:57.253920+00:00",
+  5000000
+ ],
+ [
+  "agent key created",
+  201
+ ],
+ [
+  "rotate",
+  200,
+  true
+ ],
+ [
+  "after: tier/trial",
+  "full",
+  "2026-10-20T11:18:57.253920+00:00",
+  5000000
+ ],
+ [
+  "TRIAL KEPT",
+  true
+ ],
+ [
+  "agent key still listed under new key",
+  200,
+  true
+ ],
+ [
+  "agent key still works after parent rotation",
+  200,
+  "REQUIRE_APPROVAL"
+ ],
+ [
+  "old key on decisions",
+  401,
+  "API key not accepted: key_rotated. This key was replaced by a newer one; use the key you were shown when you rotated it (console, ",
+  "after ~0s"
+ ],
+ [
+  "old key account lookup",
+  200,
+  {
+   "active": false,
+   "status": "rotated",
+   "reason": "key_rotated"
+  }
+ ]
+]

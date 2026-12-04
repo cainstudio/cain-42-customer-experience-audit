@@ -1,0 +1,38 @@
+{
+ "at": "2026-10-13T13:05:13.376Z",
+ "out": [
+  [
+   "playground explains own hold",
+   true,
+   "Held for approval, and you asked for it yourself."
+  ],
+  [
+   "own requests show Withdraw, not Approve",
+   true,
+   {
+    "withdraw": 1,
+    "approve": 0
+   }
+  ],
+  [
+   "explains two-person rule",
+   true,
+   ""
+  ],
+  [
+   "withdraw succeeds",
+   true,
+   "withdrawn"
+  ],
+  [
+   "own pending left",
+   null,
+   0
+  ],
+  [
+   "webhook empty URL message is specific",
+   true,
+   "Enter the full https:// address of your endpoint, for example https://hooks.example.com/cain | Enter the full https:// address of your endpo"
+  ]
+ ]
+}

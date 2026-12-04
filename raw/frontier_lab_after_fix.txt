@@ -1,0 +1,2 @@
+clawx.click [('mint', []), ('deleg', [200]), ('widen', []), ('eval', [200]), ('assess', [200])] | result: ALLOWED mode: assess-only / predicted consequences inside envelope; auth | errors []
+cainstudio.online [('mint', [200]), ('deleg', [200]), ('widen', [200]), ('eval', [200]), ('assess', [200])] | result: ALLOWED mode: assess-only / predicted consequences inside envelope; auth | errors []

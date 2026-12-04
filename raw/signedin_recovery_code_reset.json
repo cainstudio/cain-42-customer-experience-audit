@@ -1,0 +1,24 @@
+[
+ {
+  "step": "reset with recovery code",
+  "msg": "msg ok | Password updated. Redirecting you to sign in…"
+ },
+ {
+  "step": "login with NEW password",
+  "ok": true,
+  "msg": ""
+ },
+ {
+  "step": "login with OLD password (must fail)",
+  "ok": false,
+  "msg": "invalid username/email or password"
+ },
+ {
+  "step": "reuse the same recovery code (must fail)",
+  "msg": "msg err | that account and recovery code do not match"
+ },
+ {
+  "step": "wrong recovery code (must fail)",
+  "msg": "msg err | that account and recovery code do not match"
+ }
+]

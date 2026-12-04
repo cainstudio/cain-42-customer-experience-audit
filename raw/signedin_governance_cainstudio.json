@@ -1,0 +1,224 @@
+{
+ "site": "https://cainstudio.online",
+ "at": "2026-10-13T11:40:48Z",
+ "results": [
+  {
+   "name": "decision without a key is refused",
+   "result": "PASS",
+   "status": 401
+  },
+  {
+   "name": "decision with a made-up key is refused",
+   "result": "PASS",
+   "status": 401
+  },
+  {
+   "name": "account/plan lookup with own key",
+   "result": "PASS",
+   "status": 200,
+   "plan": "full"
+  },
+  {
+   "name": "create an agent key",
+   "result": "PASS",
+   "status": 201
+  },
+  {
+   "name": "agent's first send_email is HELD for approval, not executed",
+   "result": "PASS",
+   "status": 200,
+   "verdict": "REQUIRE_APPROVAL",
+   "secs": 0.04
+  },
+  {
+   "name": "owner sees the held action in approvals",
+   "result": "PASS",
+   "status": 200
+  },
+  {
+   "name": "another tenant's approvals list does NOT contain it",
+   "result": "PASS",
+   "status": 200
+  },
+  {
+   "name": "another tenant cannot read the held action",
+   "result": "PASS",
+   "status": 404
+  },
+  {
+   "name": "another tenant cannot approve it",
+   "result": "PASS",
+   "status": 404
+  },
+  {
+   "name": "the agent cannot approve its own action",
+   "result": "PASS",
+   "status": 403
+  },
+  {
+   "name": "still held after the failed approval attempts",
+   "result": "PASS",
+   "verdict": "REQUIRE_APPROVAL"
+  },
+  {
+   "name": "owner approves",
+   "result": "PASS",
+   "status": 200
+  },
+  {
+   "name": "retry after approval is ALLOWED",
+   "result": "PASS",
+   "verdict": "ALLOWED",
+   "tries": 1,
+   "secs": 0.59
+  },
+  {
+   "name": "approval is single-use: the next identical ask is held again",
+   "result": "PASS",
+   "verdict": "REQUIRE_APPROVAL"
+  },
+  {
+   "name": "a changed payload is not covered by the old approval",
+   "result": "PASS",
+   "verdict": "REQUIRE_APPROVAL"
+  },
+  {
+   "name": "owner denies a held action",
+   "result": "PASS",
+   "status": 200
+  },
+  {
+   "name": "after a denial the action stays blocked",
+   "result": "PASS",
+   "verdict": "REQUIRE_APPROVAL"
+  },
+  {
+   "name": "owner retrieves the decision record (evidence)",
+   "result": "PASS",
+   "status": 200
+  },
+  {
+   "name": "another tenant cannot retrieve it",
+   "result": "PASS",
+   "status": 404
+  },
+  {
+   "name": "decision has a signature",
+   "result": "PASS",
+   "status": 200,
+   "fields": [
+    "algorithm",
+    "covers",
+    "decision_id",
+    "scope_note",
+    "signature",
+    "signed"
+   ]
+  },
+  {
+   "name": "decision integrity check",
+   "result": {
+    "found": true,
+    "decision_id": "fd_2d3061e9f40141e197eb86eb",
+    "verifiable": true,
+    "intact": true,
+    "digest_matches": true
+   },
+   "status": 200
+  },
+  {
+   "name": "another tenant's decision list has none of these",
+   "result": "PASS",
+   "status": 200
+  },
+  {
+   "name": "an agent key cannot operate the kill switch",
+   "result": "PASS",
+   "status": 403
+  },
+  {
+   "name": "owner engages the kill switch",
+   "result": "PASS",
+   "status": 200
+  },
+  {
+   "name": "with the kill switch on, every action is blocked",
+   "result": "PASS",
+   "verdict": "BLOCKED",
+   "secs": 0.03
+  },
+  {
+   "name": "another tenant is NOT halted by tenant 2's kill switch",
+   "result": "PASS",
+   "verdict": "REQUIRE_APPROVAL"
+  },
+  {
+   "name": "owner releases the kill switch",
+   "result": "PASS",
+   "status": 200
+  },
+  {
+   "name": "kill switch reads as off afterwards",
+   "result": "PASS",
+   "status": 200,
+   "state": {
+    "halted": false,
+    "reason": null,
+    "engaged_at": null,
+    "engaged_by": null,
+    "history": [
+     {
+      "action": "released",
+      "reason": null,
+      "actor": "urn:cain:principal:service:20db8366328040c895b7a39d",
+      "created_at": "2026-10-13T11:40:48+00:00"
+     },
+     {
+      "action": "engaged",
+      "reason": "CX audit test",
+      "actor": "urn:cain:principal:service:20db8366328040c895b7a39d",
+      "created_at": "2026-10-13T11:40:48+00:00"
+     },
+     {
+      "action": "released",
+      "reason": null,
+      "actor": "urn:cain:principal:service:20db8366328040c895b7a39d",
+      "created_at": "2026-10-13T11:40:06+00:00"
+     },
+     {
+      "action": "engaged",
+      "reason": "CX audit test",
+      "actor": "urn:cain:principal:service:20db8366328040c895b7a39d",
+      "created_at": "2026-10-13T11:40:06+00:00"
+     }
+    ]
+   }
+  },
+  {
+   "name": "another tenant cannot revoke the agent key",
+   "result": "PASS",
+   "status": 404
+  },
+  {
+   "name": "owner revokes the agent key",
+   "result": "PASS",
+   "status": 200
+  },
+  {
+   "name": "a revoked agent key is refused",
+   "result": "PASS",
+   "status": 401,
+   "verdict": null
+  },
+  {
+   "name": "usage summary reflects activity",
+   "result": "PASS",
+   "status": 200,
+   "summary": {
+    "customer_id": "free_90f785f187a456c1",
+    "usage": {},
+    "usage_report": []
+   }
+  }
+ ]
+}

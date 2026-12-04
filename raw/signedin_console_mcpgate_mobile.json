@@ -1,0 +1,168 @@
+{
+ "n": "3",
+ "site": "mcpgate.online",
+ "mobile": true,
+ "steps": [
+  {
+   "name": "login",
+   "ms": 5321,
+   "landed": "/dashboard",
+   "msg": null,
+   "token": true
+  },
+  {
+   "name": "dashboard",
+   "ms": 4116,
+   "url": "/dashboard",
+   "title": "CAIN-42 Console",
+   "shows_username": false,
+   "badText": []
+  },
+  {
+   "name": "console#/overview",
+   "ms": 3586,
+   "chars": 2929,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/tour",
+   "ms": 3511,
+   "chars": 2673,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/play",
+   "ms": 3515,
+   "chars": 2485,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/agents",
+   "ms": 3513,
+   "chars": 2311,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/keys",
+   "ms": 3513,
+   "chars": 2192,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/approvals",
+   "ms": 3512,
+   "chars": 1760,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/live",
+   "ms": 3510,
+   "chars": 1779,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/kill",
+   "ms": 3513,
+   "chars": 1816,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/hooks",
+   "ms": 3518,
+   "chars": 1869,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/tools",
+   "ms": 3519,
+   "chars": 2777,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/cluster",
+   "ms": 3520,
+   "chars": 3487,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/api",
+   "ms": 3531,
+   "chars": 13853,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/products",
+   "ms": 3537,
+   "chars": 41028,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/moats",
+   "ms": 3520,
+   "chars": 5899,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [
+    "UNKNOWN/ERROR never become ALLOW or TRUSTED"
+   ],
+   "overflow": 0
+  },
+  {
+   "name": "console#/teacher",
+   "ms": 3522,
+   "chars": 2318,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/qa",
+   "ms": 3514,
+   "chars": 7231,
+   "head": "cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ Start here Products & services Moats Q&A Teacher ",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "logout",
+   "ms": 2125,
+   "found_button": true,
+   "url": "/login",
+   "token_after": false,
+   "key_after": false
+  },
+  {
+   "name": "dashboard_after_logout",
+   "ms": 3085,
+   "url": "/dashboard",
+   "still_shows_username": false,
+   "asks_sign_in": true
+  }
+ ],
+ "events": []
+}

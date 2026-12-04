@@ -1,0 +1,168 @@
+{
+ "n": "4",
+ "site": "clawx.click",
+ "mobile": false,
+ "steps": [
+  {
+   "name": "login",
+   "ms": 5745,
+   "landed": "/dashboard",
+   "msg": null,
+   "token": true
+  },
+  {
+   "name": "dashboard",
+   "ms": 4123,
+   "url": "/dashboard",
+   "title": "CAIN-42 Console",
+   "shows_username": true,
+   "badText": []
+  },
+  {
+   "name": "console#/overview",
+   "ms": 3522,
+   "chars": 3077,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/tour",
+   "ms": 3513,
+   "chars": 2806,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/play",
+   "ms": 3517,
+   "chars": 2615,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/agents",
+   "ms": 3512,
+   "chars": 2444,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/keys",
+   "ms": 3515,
+   "chars": 2322,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/approvals",
+   "ms": 3515,
+   "chars": 1893,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/live",
+   "ms": 3516,
+   "chars": 1912,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/kill",
+   "ms": 3518,
+   "chars": 1949,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/hooks",
+   "ms": 3537,
+   "chars": 2002,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/tools",
+   "ms": 3517,
+   "chars": 2910,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/cluster",
+   "ms": 3513,
+   "chars": 3618,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/api",
+   "ms": 3521,
+   "chars": 13986,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/products",
+   "ms": 3534,
+   "chars": 41161,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/moats",
+   "ms": 3523,
+   "chars": 6032,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [
+    "UNKNOWN/ERROR never become ALLOW or TRUSTED"
+   ],
+   "overflow": 0
+  },
+  {
+   "name": "console#/teacher",
+   "ms": 3518,
+   "chars": 2451,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "console#/qa",
+   "ms": 3519,
+   "chars": 7364,
+   "head": "One system, three sites cainstudio.online mcpgate.online clawx.click CAIN-42 Trust Fabric Console Personal owner ▾ CAIN-42 Start here Produc",
+   "badText": [],
+   "overflow": 0
+  },
+  {
+   "name": "logout",
+   "ms": 2203,
+   "found_button": true,
+   "url": "/login",
+   "token_after": false,
+   "key_after": false
+  },
+  {
+   "name": "dashboard_after_logout",
+   "ms": 3090,
+   "url": "/dashboard",
+   "still_shows_username": false,
+   "asks_sign_in": true
+  }
+ ],
+ "events": []
+}

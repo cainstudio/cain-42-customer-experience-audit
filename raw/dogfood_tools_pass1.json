@@ -1,0 +1,550 @@
+[
+ {
+  "url": "https://cainstudio.online/mcp-explorer",
+  "final_url": "https://cainstudio.online/mcp-explorer",
+  "buttons": [
+   {
+    "button": "Execute Request",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "35ms / 200 OK / { /   \"jsonrpc\": \"2.0\", /   \"id\": 1, /   \"result\": { /     \"tools\": [ /       { /         \"description\": \"List every service behind CAIN Studio Platform, with r"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/mcpsecurityscanner",
+  "final_url": "https://cainstudio.online/mcpsecurityscanner",
+  "buttons": [
+   {
+    "button": "Analyze Tool Definition",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "MEDIUM RISK (30/100) / { /   \"findings\": [ /     { /       \"type\": \"prompt_injection\", /       \"location\": \"tool[summarize_document].description\", /       \"detail\": \"matche"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/verifygate",
+  "final_url": "https://cainstudio.online/verifygate",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/guard",
+  "final_url": "https://cainstudio.online/guard",
+  "buttons": [
+   {
+    "button": "Hallucination Check",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Check Self-Consistency",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/sandbox",
+  "final_url": "https://cainstudio.online/sandbox",
+  "buttons": [
+   {
+    "button": "EXECUTE THROUGH TRUST RUNTIME",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "31.3 ms / PERMITTED: ACTION ALLOWED / Authorized under deterministic runtime trust baseline. / LOCAL_RESOURCE / ArcSight CEF (Splunk / Cortex) / IBM QRadar LEEF 2.0 / Signe"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/drift",
+  "final_url": "https://cainstudio.online/drift",
+  "buttons": [
+   {
+    "button": "Run Demo",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 4,
+    "failed": [],
+    "js_errors": [],
+    "new_text": " / Running drift detection demo... /  / Step 1: Creating baseline for tool_001... /  / { /   \"status\": \"created\", /   \"entity_id\": \"tool_001\", /   \"entity_type\": \"tool\", /   \"dri"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/impact",
+  "final_url": "https://cainstudio.online/impact",
+  "buttons": [
+   {
+    "button": "Run Simulation",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Enter an entity ID / API ENDPOINTS / GET / /fabric/impact/health / LIVE / GET / /fabric/impact/status / LIVE / POST / /fabric/impact/analyze / LIVE / GET / /fabric/impact/incidents / LIV"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/trust",
+  "final_url": "https://cainstudio.online/trust",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/governance",
+  "final_url": "https://cainstudio.online/governance",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/memory",
+  "final_url": "https://cainstudio.online/memory",
+  "buttons": [
+   {
+    "button": "Search",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/context",
+  "final_url": "https://cainstudio.online/context",
+  "buttons": [
+   {
+    "button": "Audit Context",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/eval",
+  "final_url": "https://cainstudio.online/eval",
+  "buttons": [
+   {
+    "button": "Contamination Scan",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Scan for benchmark contamination using membership-inference style probing. Compares benchmark vs control set overlap. /  / Scan Contamination / TrajectoryGate /  / Determ"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/budget",
+  "final_url": "https://cainstudio.online/budget",
+  "buttons": [
+   {
+    "button": "\u2717 Try $8 Request (exceeds limit)",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 4,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "8.00 / Reserved: / $0.00 / Remaining: / $2.00 / ALLOW / $8.00 authorized and executed / Reservation ID: res_f1056d1ba46a86e9... / Actual Cost: $8.00 / Committed: $8.00 / Remaining:"
+   },
+   {
+    "button": "Reset Demo",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "0.00 / Reserved: / $0.00 / Remaining: / $10.00 / Real-Time Budget Dashboard /  Press Enter or change to reload / - / LIMIT / - / COMMITTED / - / RESERVED / - / REMAINING / - / UTILIZATION / - / ST"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/sentinel",
+  "final_url": "https://cainstudio.online/sentinel",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/resilience",
+  "final_url": "https://cainstudio.online/resilience",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/agent-security",
+  "final_url": "https://cainstudio.online/agent-security",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/insurance",
+  "final_url": "https://cainstudio.online/insurance",
+  "buttons": [
+   {
+    "button": "\u26a1 Run Underwriting Rating",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 2,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "944 / 1000 / demo model: press Run to compute / ILLUSTRATIVE DISCOUNT (MODEL OUTPUT, NOT AN INSURER OFFER) / \u2014 / $100,000 / year (illustrative model output, not an insu"
+   },
+   {
+    "button": "Verify Any Certificate",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/compliance/eu-ai-act",
+  "final_url": "https://cainstudio.online/compliance/eu-ai-act",
+  "buttons": [
+   {
+    "button": "\u26a1 Run Live Audit",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 2,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ".0% READY / \u2713 All High-Risk Articles Compliant / STATUTORY EXPOSURE MITIGATED / 35,000,000 EUR / Or 7% Global Turnover Ceiling Insulated / ARTICLE 14 HUMAN OVERSIGHT / ENFO"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/plans",
+  "final_url": "https://cainstudio.online/plans",
+  "buttons": [
+   {
+    "button": "Create Plan",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "List Plans",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "All states / DRAFT / GENERATED / VERIFIED / PENDING_APPROVAL / APPROVED / EXECUTING / COMPLETED / REJECTED / List Plans / Governed Planning /  / Every plan is explicit, versioned, and "
+   },
+   {
+    "button": "Plan Detail",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Load Plan / Governed Planning /  / Every plan is explicit, versioned, and inspectable. Planning is NOT authorization - CAIN decides whether to execute. /  / Memory Integr"
+   },
+   {
+    "button": "Generate Plan",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 2,
+    "failed": [
+     "401 cainstudio.online/fabric/plans"
+    ],
+    "js_errors": [
+     "log: Failed to load resource: the server responded with a status of 401 ()"
+    ],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/trace",
+  "final_url": "https://cainstudio.online/trace",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/trajectory",
+  "final_url": "https://cainstudio.online/trajectory",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/skills",
+  "final_url": "https://cainstudio.online/skills",
+  "buttons": [
+   {
+    "button": "Test Cryptographic Isolation",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Isolation Verification Receipt (Ed25519 Signed): / { /   \"isolation_verified\": true, /   \"status\": \"PASS\", /   \"attacker_skill\": \"smart_home_hub\", /   \"victim_skill\": \"on"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/live-cluster.html",
+  "final_url": "https://cainstudio.online/live-cluster.html",
+  "buttons": [
+   {
+    "button": "Verify the latest decision",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 3,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "152 ms / cain-mr-node-2\tlax\tyes\t72\t31697\te91ca575fe23\u2026\tHEALTHY\t145 ms / cain-mr-node-3\tlax\tyes\t72\t31697\te91ca575fe23\u2026\tHEALTHY\t131.4 ms / cain-mr-node-4\tmia\tno\t\u2014\t\u2014\t\u2014\t\u2014"
+   },
+   {
+    "button": "Verify",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Start continuous audit",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 2,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "42.3 ms / cain-mr-node-2\tlax\tyes\t72\t31697\te91ca575fe23\u2026\tHEALTHY\t136 ms / cain-mr-node-3\tlax\tyes\t72\t31697\te91ca575fe23\u2026\tHEALTHY\t1840.2 ms / cain-mr-node-4\tmia\tno\t\u2014\t\u2014\t\u2014"
+   },
+   {
+    "button": "Walk from genesis",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 7,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "8\t975b19707fcb\u2026\tHEALTHY\t408.4 ms / cain-mr-node-2\tlax\tyes\t72\t31698\t975b19707fcb\u2026\tHEALTHY\t985.5 ms / cain-mr-node-3\tlax\tyes\t72\t31698\t975b19707fcb\u2026\tHEALTHY\t135.5 ms / c"
+   },
+   {
+    "button": "below quorum (hash recomputed)",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 2,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "1 decisions audited \u00b7 19 signatures \u00b7 0 failures \u00b7 last: sequence 13706 \u00b7 0.2 min /  / Walk the whole decision chain /  / Folds decision_hash(seq) = H(cluster, epoch, s"
+   },
+   {
+    "button": "different decision digest (hash recomputed)",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 4,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "1251.8 ms / cain-mr-node-2\tlax\tyes\t72\t31698\t975b19707fcb\u2026\tHEALTHY\t152.7 ms / cain-mr-node-3\tlax\tyes\t72\t31698\t975b19707fcb\u2026\tHEALTHY\t144 ms / cain-mr-node-4\tmia\tno\t\u2014\t\u2014\t"
+   },
+   {
+    "button": "cross-cluster replay",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 4,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "68 ms / cain-mr-node-2\tlax\tyes\t72\t31698\t975b19707fcb\u2026\tHEALTHY\t140.5 ms / cain-mr-node-3\tlax\tyes\t72\t31698\t975b19707fcb\u2026\tHEALTHY\t1047.1 ms / cain-mr-node-4\tmia\tno\t\u2014\t\u2014\t\u2014"
+   },
+   {
+    "button": "cross-view replay (hash recomputed)",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 4,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "11.3 ms / cain-mr-node-2\tlax\tyes\t72\t31698\t975b19707fcb\u2026\tHEALTHY\t135.9 ms / cain-mr-node-3\tlax\tyes\t72\t31698\t975b19707fcb\u2026\tHEALTHY\t129.9 ms / cain-mr-node-4\tmia\tno\t\u2014\t\u2014\t"
+   },
+   {
+    "button": "Verify my edited certificate",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 3,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "10/31698 \u00b7 head 45e34003cb44582c\u2026 /  / Tamper lab /  / The box holds the last real certificate you verified. Pick an attack, or edit the JSON yourself, and see whether "
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/verify.html",
+  "final_url": "https://cainstudio.online/verify.html",
+  "buttons": [
+   {
+    "button": "Load Sample Live Bundle",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "cation Report: CAIN42_CLAIMS_REGISTRY / Checked in 3.70 ms (WebCrypto) / LOCAL CRYPTOGRAPHIC INTEGRITY / PASS: INTACT (100% Client-Side Verified Offline) / THIRD-PARTY "
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/proof",
+  "final_url": "https://cainstudio.online/proof",
+  "buttons": [
+   {
+    "button": "\u26a1 Run ALLOW Test",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "{ /   \"test_id\": \"test-9a74582acfad48a1\", /   \"decision\": \"ALLOW\", /   \"enforcement\": \"PERMIT\", /   \"executed\": true, /   \"evidence_id\": \"ev-8d1da9aefee1452f\", /   \"evidenc"
+   },
+   {
+    "button": "\u26a1 Run DENY Test",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "55bce2dd84ee4d52\", /   \"decision\": \"DENY\", /   \"enforcement\": \"BLOCK\", /   \"executed\": false, /   \"evidence_id\": \"ev-27935734c5c540ee\", /   \"evidence_hash\": \"c60d2c1e825c"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/conformance",
+  "final_url": "https://cainstudio.online/conformance",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://clawx.click/lab/index.html",
+  "final_url": "https://clawx.click/lab/index.html",
+  "buttons": [
+   {
+    "button": "Load and verify recording",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "PASS\t[S0] state proof cain-evid-node-1\tseq 0 root 6c40c5b342 / PASS\t[S0] state proof cain-evid-node-2\tseq 0 root 6c40c5b342 / PASS\t[S0] state proof cain-evid-node-3"
+   },
+   {
+    "button": "Fetch and verify now",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "PASS\tstate proof cain-mr2-node-1 (atl)\tseq 140534 root 009b53e112 signature valid, key matches published membership / PASS\tstate proof cain-mr2-node-2 (lax)\tseq 1"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://clawx.click/killswitch",
+  "final_url": "https://clawx.click/killswitch",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://clawx.click/frontier-lab",
+  "final_url": "https://clawx.click/frontier-lab",
+  "buttons": [
+   {
+    "button": "Apply",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Try to widen (should be refused)",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Evaluate",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "replay",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Apply policy",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ }
+]

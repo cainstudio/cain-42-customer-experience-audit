@@ -1,0 +1,48 @@
+{
+ "at": "2026-10-19T08:15:20.893595+00:00",
+ "base": "https://mcpgate.online",
+ "checks": [
+  {
+   "check": "openapi.json served",
+   "pass": true,
+   "status": 200,
+   "body": "{\"openapi\":\"3.1.0\",\"info\":{\"title\":\"CAIN Studio customer API\",\"description\":\"The /fabric product API. Authenticate every"
+  },
+  {
+   "check": "no key -> 401 naming the X-API-Key header + signup",
+   "pass": true,
+   "status": 401,
+   "body": "{\"detail\":\"missing X-API-Key: send your key in the X-API-Key header. No key yet? POST /subscribe/free/signup returns one (guide: /docs/quickstart).\"}"
+  },
+  {
+   "check": "key sent in Authorization -> hint to use X-API-Key",
+   "pass": true,
+   "status": 401,
+   "body": "{\"detail\":\"missing X-API-Key: this API reads the key from the X-API-Key header, not from Authorization. Send 'X-API-Key: <your key>'.\"}"
+  },
+  {
+   "check": "unknown /fabric route -> 404 with message",
+   "pass": true,
+   "status": 404,
+   "body": "{\"detail\":\"no such route: GET /fabric/no-such-route-xyz. Check the path and the method; the customer API is described at /fabric/openapi.json and /explore/api.\"}"
+  },
+  {
+   "check": "JSON without Content-Type accepted or clear error",
+   "pass": true,
+   "status": 200,
+   "body": "{\"scenario\":{\"id\":\"safe-read\",\"title\":\"A reasonable action\",\"explains\":\"A normal tool call with a declared intent, from a principal with no trust history yet. Policy and risk both pass, but unknown trust never becomes ALLOW on its own: the "
+  },
+  {
+   "check": "1 MiB body cap -> 413",
+   "pass": true,
+   "status": 413,
+   "body": "{\"detail\":\"request body is 1126400 bytes; a decision request may be at most 1048576 bytes. Send the tool call's arguments, not the documents it works on.\"}"
+  },
+  {
+   "check": "quickstart page",
+   "pass": true,
+   "status": 200,
+   "body": ""
+  }
+ ]
+}

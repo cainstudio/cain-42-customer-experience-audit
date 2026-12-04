@@ -1,0 +1,22 @@
+safe-read              expect='REQUIRE_APPROVAL'               -> 200 verdict=REQUIRE_APPROVAL blocked_by=[] 0.03s
+prompt-injection       expect='denied by risk'                 -> 200 verdict=BLOCKED blocked_by=['risk', 'trust'] 0.03s
+malformed-plan         expect='denied by verification'         -> 200 verdict=BLOCKED blocked_by=['verification', 'actionproof'] 0.06s
+mission-inside         expect='mission: allow'                 -> 200 verdict=REQUIRE_APPROVAL blocked_by=[] 0.03s
+mission-escalation     expect='BLOCKED by mission'             -> 200 verdict=BLOCKED blocked_by=['mission'] 0.03s
+horizon-inside         expect='consequence: allow'             -> 200 verdict=REQUIRE_APPROVAL blocked_by=[] 0.02s
+horizon-exhausted      expect='BLOCKED by consequence'         -> 200 verdict=BLOCKED blocked_by=['consequence'] 0.02s
+governance-program-allowed expect='governance: allow'              -> 200 verdict=REQUIRE_APPROVAL blocked_by=[] 0.18s
+governance-program-reauth expect='BLOCKED by governance'          -> 200 verdict=BLOCKED blocked_by=['governance'] 0.18s
+prediction-inside      expect='prediction: allow'              -> 200 verdict=REQUIRE_APPROVAL blocked_by=[] 1.30s
+prediction-outside     expect='BLOCKED by prediction'          -> 200 verdict=BLOCKED blocked_by=['prediction'] 0.07s
+autonomy-certified     expect='autonomy: allow'                -> 200 verdict=REQUIRE_APPROVAL blocked_by=[] 0.04s
+autonomy-substituted   expect='BLOCKED by autonomy'            -> 200 verdict=BLOCKED blocked_by=['autonomy'] 0.03s
+federation-inside      expect='federation: allow'              -> 200 verdict=REQUIRE_APPROVAL blocked_by=[] 0.03s
+federation-transfer    expect='BLOCKED by federation'          -> 200 verdict=BLOCKED blocked_by=['federation'] 0.03s
+continuity-permit      expect='continuity: allow'              -> 200 verdict=REQUIRE_APPROVAL blocked_by=[] 0.94s
+continuity-confused-deputy expect='BLOCKED by continuity'          -> 200 verdict=BLOCKED blocked_by=['continuity'] 0.03s
+coherence-matched      expect='coherence: allow'               -> 200 verdict=REQUIRE_APPROVAL blocked_by=[] 0.04s
+coherence-mixed        expect='BLOCKED by coherence'           -> 200 verdict=BLOCKED blocked_by=['coherence'] 0.04s
+e42-governed-tool      expect='ALLOW / EXECUTED'               -> 200 verdict=ALLOW blocked_by=None 0.15s
+unknown scenario -> 400 {"detail":"unknown scenario. GET /fabric/try lists them."}
+malformed json -> 200 {"scenario":{"id":"safe-read","title":"A reasonable action","explains":"A normal tool call with a declared intent, from a principal with no trust hist

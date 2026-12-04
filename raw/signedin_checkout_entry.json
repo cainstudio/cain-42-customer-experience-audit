@@ -1,0 +1,46 @@
+{
+ "at": "2026-10-13T13:10:16.124Z",
+ "out": [
+  [
+   "pricing CTAs (signed out)",
+   [
+    {
+     "t": "Get started",
+     "h": "/signup"
+    },
+    {
+     "t": "Subscribe",
+     "h": ""
+    },
+    {
+     "t": "Subscribe",
+     "h": ""
+    },
+    {
+     "t": "Quickstart",
+     "h": "https://cainstudio.online/quickstart"
+    }
+   ]
+  ],
+  [
+   "upgrade buttons in #/billing",
+   [
+    "starter:Upgrade to Starter",
+    "full:Keep Full after the trial"
+   ]
+  ],
+  [
+   "after clicking first upgrade",
+   {
+    "url": "https://checkout.stripe.com/c/pay/cs_[session]#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNSknZHVsTmB8Jz8ndW5aaWxzYFowNFFGTF1oSTNLNWZvVlBWdkdxM2BWZlRmY29ndnNuVmlmfz1EXEtiY31TU11ccmpcPDVIU048bWtzTUFBclExc1RvbHZxNUpmMnB0aVUwY0RPU2x9aDdhajU1Ql02MGprcjQnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ3Zsa2JpYFpscWBoJyknYGtkZ2lgVWlkZmBtamlhYHd2Jz9xd3BgeCUl",
+    "onStripe": true,
+    "mode": "LIVE",
+    "shows": "Back FIRME AI Subscribe to CAIN-42 Professional $19.75 per month OR Contact information Email cxaudit1013-4@cainstudio.online Payment method Card Card information Accepted card types: Visa, Mastercard, American Express, Discover, JCB, Diners Club, and UnionPay"
+   }
+  ],
+  [
+   "http errors",
+   []
+  ]
+ ]
+}

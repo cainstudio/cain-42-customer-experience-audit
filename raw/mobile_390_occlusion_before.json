@@ -1,0 +1,780 @@
+[
+ {
+  "url": "https://cainstudio.online/",
+  "covered": [
+   "security.txt <- ctw ctw-home",
+   "API reference <- ctw ctw-home"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/",
+  "covered": [
+   "Status <- ctw ctw-home",
+   "security.txt <- ctw ctw-home",
+   "API reference <- ctw ctw-home"
+  ]
+ },
+ {
+  "url": "https://clawx.click/",
+  "covered": [
+   "External grading package <- ctw ctw-home"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/inventions.html",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/architecture",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/trust-fabric",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/governance",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/trust",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/impact",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/drift",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/live-cluster.html",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/status",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/metrics",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/console",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/mcp",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/mcp-explorer",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/mcpsecurityscanner",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/guard",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/sandbox",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/catalog",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/skills",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/tools",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/integrations",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/policies",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/quickstart",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/docs",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/api",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/docs/sdk",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/docs/ai-quickstart",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/mcp/docs",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/sdk",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/python",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/typescript",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/cli",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/learn",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/troubleshooting",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/faq",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/glossary",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/now.html",
+  "covered": [
+   "security.txt <- ctw ctw-home",
+   "API reference <- ctw ctw-home"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/verification-center/",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/proof",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/verify.html",
+  "covered": [
+   "Status <- ctw ctw-home",
+   "security.txt <- ctw ctw-home",
+   "API reference <- ctw ctw-home"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/conformance",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/verifygate",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/proof/independent-testing",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/proof/byzantine-cluster",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/changelog",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/roadmap",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/cain/what-cain-does-not-do",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/threat-model",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/security",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/observability",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/trace",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/trajectory",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/memory",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/context",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/eval",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/budget",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/sentinel",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/resilience",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/agent-security",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/compliance",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/compliance/eu-ai-act",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/insurance",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/marketplace",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/plans",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/pricing",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/dpa",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/sla",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/subprocessors",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/services",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/mission",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/founder.html",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/demo",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/book-demo",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/join",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/llms.txt",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/snapshot",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/login",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/signup",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/fabric",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online",
+  "covered": [
+   "security.txt <- ctw ctw-home",
+   "API reference <- ctw ctw-home"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online",
+  "covered": [
+   "Status <- ctw ctw-home",
+   "security.txt <- ctw ctw-home",
+   "API reference <- ctw ctw-home"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/not-yet",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/terms",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/privacy",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/refund",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/.well-known/security.txt",
+  "covered": []
+ },
+ {
+  "url": "https://mcpgate.online/now.html",
+  "covered": [
+   "security.txt <- ctw ctw-home",
+   "API reference <- ctw ctw-home"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/faq",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/inventions.html",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/docs",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/pricing",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/login",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/signup",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/mission",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/fabric",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/changelog",
+  "covered": []
+ },
+ {
+  "url": "https://mcpgate.online/status",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/trust",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/security",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/subprocessors",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/not-yet",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/founder.html",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/roadmap",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/terms",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/privacy",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/refund",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/dpa",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/sla",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/.well-known/security.txt",
+  "covered": []
+ },
+ {
+  "url": "https://clawx.click/now.html",
+  "covered": []
+ },
+ {
+  "url": "https://clawx.click/inventions.html",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://clawx.click/founder.html",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://clawx.click/evidence/claims/index.html",
+  "covered": []
+ },
+ {
+  "url": "https://clawx.click/lab/index.html",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://clawx.click/live-cluster.html",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://clawx.click/evidence/auditor-kit/8.3.2/",
+  "covered": []
+ },
+ {
+  "url": "https://clawx.click/changelog",
+  "covered": []
+ },
+ {
+  "url": "https://clawx.click/evidence/history/homepages-2026-09-25/clawx-home.html",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/forgot-password",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/dashboard",
+  "covered": []
+ },
+ {
+  "url": "https://cainstudio.online/start",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/docs/start",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/beta",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://cainstudio.online/this-does-not-exist-cxaudit",
+  "covered": []
+ },
+ {
+  "url": "https://mcpgate.online/dashboard",
+  "covered": []
+ },
+ {
+  "url": "https://mcpgate.online/beta",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpgate.online/this-does-not-exist-cxaudit",
+  "covered": []
+ },
+ {
+  "url": "https://clawx.click/signup",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://clawx.click/login",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://clawx.click/dashboard",
+  "covered": []
+ },
+ {
+  "url": "https://clawx.click/book-demo",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://clawx.click/this-does-not-exist-cxaudit",
+  "covered": []
+ },
+ {
+  "url": "https://verifygate.mcpgate.online/",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ },
+ {
+  "url": "https://mcpsecurityscanner.mcpgate.online/",
+  "covered": [
+   "API reference <- ctw"
+  ]
+ }
+]

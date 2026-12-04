@@ -1,0 +1,567 @@
+{
+ "tool": "crawl.py (httpx, 8 connections, follow redirects)",
+ "started": "2026-10-13T10:23Z",
+ "total_urls": 7500,
+ "non_200": {
+  "https://cainstudio.online/${href}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/dashboard"
+  },
+  "https://cainstudio.online/${u}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/dashboard"
+  },
+  "https://cainstudio.online/${hx(L[k])}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/dashboard"
+  },
+  "https://cainstudio.online/${hx(p.links.docs)}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/dashboard"
+  },
+  "https://cainstudio.online/${hx(next[0])}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/dashboard"
+  },
+  "https://cainstudio.online/${exLink(": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/dashboard"
+  },
+  "https://cainstudio.online/${h}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/dashboard"
+  },
+  "https://cainstudio.online/${hx(e.url)}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/dashboard"
+  },
+  "https://cainstudio.online/${hx(href)}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/dashboard"
+  },
+  "https://cainstudio.online/docs/quickstart.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/try.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/docs/sdk-python.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/decisions": {
+   "status": 401,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/subscribe/rotate-key": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/${s.github_source_url}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/formal"
+  },
+  "https://cainstudio.online/${s.raw_download_url}": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/formal"
+  },
+  "https://cainstudio.online/tools/send_email.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/agent-keys.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/accounts/login": {
+   "status": 405,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/tools/send_email": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/tool-rules": {
+   "status": 401,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/decisions.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/keys": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/agent-keys": {
+   "status": 401,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/tool-rules/test": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/trajectories.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/accounts/signup": {
+   "status": 405,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/docs/sso.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/accounts/reset-password/recovery-code": {
+   "status": 405,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/cain/what-cain-does-not-do.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/trajectories": {
+   "status": 401,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/explore/recipes.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/fabric/compliance": {
+   "status": 401,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/docs/beside-your-gateway.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/docs/mcp.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/docs/integrations.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/docs/trace.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/accounts/recovery-codes/regenerate.": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/accounts/forgot-password": {
+   "status": 405,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://cainstudio.online/continuous-verification": {
+   "status": 404,
+   "linked_from": "https://cainstudio.online/faq"
+  },
+  "https://mcpgate.online/${href}": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/console"
+  },
+  "https://mcpgate.online/${u}": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/console"
+  },
+  "https://mcpgate.online/${hx(L[k])}": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/console"
+  },
+  "https://mcpgate.online/${hx(p.links.docs)}": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/console"
+  },
+  "https://mcpgate.online/${exLink(": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/console"
+  },
+  "https://mcpgate.online/${hx(next[0])}": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/console"
+  },
+  "https://mcpgate.online/${hx(e.url)}": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/console"
+  },
+  "https://mcpgate.online/${h}": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/console"
+  },
+  "https://mcpgate.online/${hx(href)}": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/console"
+  },
+  "https://mcpgate.online/fabric/decisions": {
+   "status": 401,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/docs/sdk-python.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/docs/quickstart.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/try.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/tools/send_email.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/keys": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/subscribe/rotate-key": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/agent-keys.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/accounts/login": {
+   "status": 405,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/tools/send_email": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/tool-rules": {
+   "status": 401,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/accounts/signup": {
+   "status": 405,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/agent-keys": {
+   "status": 401,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/decisions.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/tool-rules/test": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/trajectories.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/docs/sso.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/accounts/reset-password/recovery-code": {
+   "status": 405,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/accounts/recovery-codes/regenerate.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/accounts/forgot-password": {
+   "status": 405,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/compliance": {
+   "status": 401,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/trajectories": {
+   "status": 401,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/docs/mcp.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/cain/what-cain-does-not-do.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/docs/integrations.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/docs/beside-your-gateway.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/explore/recipes.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/continuous-verification": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/docs/trace.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/crossplatform/grant/to-mcpgate": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/crossplatform/grant/from-mcpgate": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/crossplatform/grants": {
+   "status": 401,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/settings": {
+   "status": 401,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/identity/whoami.": {
+   "status": 401,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/status.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/admin/fuzzer-blocklist-status": {
+   "status": 403,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/identity/agent-tokens.": {
+   "status": 401,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/admin/opa-status": {
+   "status": 403,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/agents": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/audit/verify": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/fabric/domains.": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/downloads": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/internal": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://mcpgate.online/founder": {
+   "status": 404,
+   "linked_from": "https://mcpgate.online/faq"
+  },
+  "https://clawx.click/book-demo.js": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/book-demo.css": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/architecture": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/trust-fabric": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/governance": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/drift": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/metrics": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/mcp-explorer": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/impact": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/mcp": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/mcpsecurityscanner": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/tools": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/console": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/guard": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/integrations": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/api": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/policies": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/python": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/mcp/docs": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/typescript": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/troubleshooting": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/conformance": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/threat-model": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/proof": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/observability": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/trace": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/verifygate": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/trajectory": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/proof/independent-testing": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/proof/byzantine-cluster": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/context": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/eval": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/sentinel": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/cain/what-cain-does-not-do": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/agent-security": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/compliance/eu-ai-act": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/compliance": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/budget": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/insurance": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/plans": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/services": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/join": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/demo": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/marketplace": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/memory": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  },
+  "https://clawx.click/resilience": {
+   "status": 404,
+   "linked_from": "https://clawx.click/book-demo"
+  }
+ },
+ "notes": [
+  "20 URLs contain JS template literals (${...}) and are crawler false positives",
+  "clawx.click/book-demo entries are a crawler artefact: the page 302s to cainstudio.online/book-demo and relative links were resolved against the pre-redirect URL"
+ ]
+}

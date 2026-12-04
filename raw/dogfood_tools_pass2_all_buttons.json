@@ -1,0 +1,662 @@
+[
+ {
+  "url": "https://cainstudio.online/verifygate",
+  "final_url": "https://cainstudio.online/verifygate",
+  "buttons": [
+   {
+    "button": "Function Equivalence Mode",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Contract Compliance Mode",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Safe Integer Division (Holds) / Invalid Postcondition (Violation) / FUNCTION SOURCE / PRECONDITION (BOOLEAN EXPR OVER PARAMETERS) / POSTCONDITION (BOOLEAN EXPR OVER PAR"
+   },
+   {
+    "button": "Off-by-One Bug (Counterexample)",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Max() Refactor (Proved Identical)",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Double vs Add (Proved Identical)",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Prove Equivalence with Z3",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/trust",
+  "final_url": "https://cainstudio.online/trust",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/governance",
+  "final_url": "https://cainstudio.online/governance",
+  "buttons": [
+   {
+    "button": "+ Create Policy",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "reate Governance Policy / Name / Description / Priority (1-1000, lower = higher priority) / Cancel / Create /  / CAIN Governance \u00b7 API \u00b7 Documentation \u00b7 CAIN Studio /  / OUR MISS"
+   },
+   {
+    "button": "Refresh",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 3,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "0 / POLICIES / 0 / ACTIVE / 0 / PENDING APPROVALS / 0 / AUTHORITIES / + Create Policy / Refresh / Governance Policies / No governance policies. Create one to get started. / API Referen"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/sentinel",
+  "final_url": "https://cainstudio.online/sentinel",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/resilience",
+  "final_url": "https://cainstudio.online/resilience",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/agent-security",
+  "final_url": "https://cainstudio.online/agent-security",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/trace",
+  "final_url": "https://cainstudio.online/trace",
+  "buttons": [
+   {
+    "button": "Refresh",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/trajectory",
+  "final_url": "https://cainstudio.online/trajectory",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/impact",
+  "final_url": "https://cainstudio.online/impact",
+  "buttons": [
+   {
+    "button": "Run Simulation",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Enter an entity ID / API ENDPOINTS / GET / /fabric/impact/health / LIVE / GET / /fabric/impact/status / LIVE / POST / /fabric/impact/analyze / LIVE / GET / /fabric/impact/incidents / LIV"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/drift",
+  "final_url": "https://cainstudio.online/drift",
+  "buttons": [
+   {
+    "button": "Run Demo",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 4,
+    "failed": [],
+    "js_errors": [],
+    "new_text": " / Running drift detection demo... /  / Step 1: Creating baseline for tool_001... /  / { /   \"status\": \"created\", /   \"entity_id\": \"tool_001\", /   \"entity_type\": \"tool\", /   \"dri"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/sandbox",
+  "final_url": "https://cainstudio.online/sandbox",
+  "buttons": [
+   {
+    "button": "\u2713 Safe Health Read\nread /health (Allow)",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "\u26a1 Sensitive DB Query\nquery /users (Tenant-Wide)",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "85 / EXECUTE THROUGH TRUST RUNTIME / EXECUTION VERDICT & SOC TELEMETRY / 41.1 ms / PERMITTED: ACTION ALLOWED / Authorized under deterministic runtime trust baseline. / LOCA"
+   },
+   {
+    "button": "EXECUTE THROUGH TRUST RUNTIME",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "4.4 ms / PERMITTED: ACTION ALLOWED / Authorized under deterministic runtime trust baseline. / LOCAL_RESOURCE / ArcSight CEF (Splunk / Cortex) / IBM QRadar LEEF 2.0 / Signed"
+   },
+   {
+    "button": "ArcSight CEF (Splunk / Cortex)",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "IBM QRadar LEEF 2.0",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "LEEF:2.0|CAIN|TrustFabric|2.0.0|CAIN-SEC-001|devTime=2026-10-13T12:03:02.866380+00:00\tusrName=agent-01\taction=query\ttarget=/database/users\tverdict=ALLOW\tblastRa"
+   },
+   {
+    "button": "Signed WORM JSON",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "{ /   \"version\": \"cain.telemetry/v1\", /   \"event_id\": \"CAIN-SEC-001\", /   \"event_name\": \"Live Agent Execution Simulation\", /   \"severity\": \"2\", /   \"timestamp\": \"2026-10-"
+   },
+   {
+    "button": "Court Affidavit",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "================================================================================ /                CAIN TRUST FABRIC - WORM CAUSAL EVIDENCE CERTIFICATE /            "
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/memory",
+  "final_url": "https://cainstudio.online/memory",
+  "buttons": [
+   {
+    "button": "Write Memory",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 3,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "7 / MEMORIES / 0 / TRUSTED / 7 / UNVERIFIED / 0 / REVOKED / - / EXPIRED / Loading system state... / Interactive Memory Demo /  / Store a memory and see it pass through CAIN governance. /  / "
+   },
+   {
+    "button": "Retrieve Trusted",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "6 PM / IDENTITY: / VERIFIED / TENANT: / VERIFIED / POLICY: / ALLOW / SECURITY: / SAFE / MEMORY: / TRUSTED / PROVENANCE: / VERIFIED / RESULT: / RETRIEVED / Trust Levels / UNVERIFIED /  / Newly writ"
+   },
+   {
+    "button": "Retrieve Unverified",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "30 PM / IDENTITY: / VERIFIED / TENANT: / VERIFIED / POLICY: / DENY / SECURITY: / SUSPICIOUS / MEMORY: / UNVERIFIED / PROVENANCE: / UNKNOWN / RESULT: / NOT PROVIDED / Trust Levels / UNVERIFIED / "
+   },
+   {
+    "button": "Search",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/budget",
+  "final_url": "https://cainstudio.online/budget",
+  "buttons": [
+   {
+    "button": "\u2713 Allow $3 Request",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 2,
+    "failed": [
+     "403 cainstudio.online/fabric/budgets/budget_0112218845e47f35e71c3a8da0aa6146/reserve"
+    ],
+    "js_errors": [
+     "log: Failed to load resource: the server responded with a status of 403 ()"
+    ],
+    "new_text": "Error: insufficient_budget / Real-Time Budget Dashboard /  Press Enter or change to reload / - / LIMIT / - / COMMITTED / - / RESERVED / - / REMAINING / - / UTILIZATION / - / STATUS / + Creat"
+   },
+   {
+    "button": "\u2717 Try $8 Request (exceeds limit)",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 2,
+    "failed": [
+     "403 cainstudio.online/fabric/budgets/budget_0112218845e47f35e71c3a8da0aa6146/reserve"
+    ],
+    "js_errors": [
+     "log: Failed to load resource: the server responded with a status of 403 ()"
+    ],
+    "new_text": ""
+   },
+   {
+    "button": "Reset Demo",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Real-Time Budget Dashboard /  Press Enter or change to reload / - / LIMIT / - / COMMITTED / - / RESERVED / - / REMAINING / - / UTILIZATION / - / STATUS / + Create Budget / Refresh / Enter a te"
+   },
+   {
+    "button": "+ Create Budget",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "reate Budget / Budget Name / Scope / Tenant / Agent / Agent Key / Workflow / Tool / Limit (USD) / Period / Monthly / Daily / Weekly / Infinite / Cancel / Create /  / CAIN Budget \u2014 Hard enforceme"
+   },
+   {
+    "button": "Refresh",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "$10.00 / LIMIT / $8.00 / COMMITTED / $0.00 / RESERVED / $2.00 / REMAINING / 80.0% / UTILIZATION / warning / STATUS / + Create Budget / Refresh / Demo Budget - 5 Second Test / budget_01122188"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/insurance",
+  "final_url": "https://cainstudio.online/insurance",
+  "buttons": [
+   {
+    "button": "\u26a1 Run Underwriting Rating",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 2,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "944 / 1000 / demo model: press Run to compute / ILLUSTRATIVE DISCOUNT (MODEL OUTPUT, NOT AN INSURER OFFER) / \u2014 / $100,000 / year (illustrative model output, not an insu"
+   },
+   {
+    "button": "\ud83d\udcdc Issue Signed Certificate",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "4d7394d1c6c24574 / Underwritten Tenant:      enterprise-default / Insured Agent Fleet:      demo-fleet / Attestation Timestamp:    2026-10-13T12:04:05.272568+00:00 / Ac"
+   },
+   {
+    "button": "Recalculate Rating",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 2,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "7831d4423fcf4171 / Underwritten Tenant:      enterprise-default / Insured Agent Fleet:      demo-fleet / Attestation Timestamp:    2026-10-13T12:04:08.814058+00:00 / Ac"
+   },
+   {
+    "button": "Verify Any Certificate",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/skills",
+  "final_url": "https://cainstudio.online/skills",
+  "buttons": [
+   {
+    "button": "Test Cryptographic Isolation",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Isolation Verification Receipt (Ed25519 Signed): / { /   \"isolation_verified\": true, /   \"status\": \"PASS\", /   \"attacker_skill\": \"smart_home_hub\", /   \"victim_skill\": \"on"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/marketplace",
+  "final_url": "https://cainstudio.online/marketplace",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/mcp-explorer",
+  "final_url": "https://cainstudio.online/mcp-explorer",
+  "buttons": [
+   {
+    "button": "tools/list",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "resources/list",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "prompts/list",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "tools/call (pricing)",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "tools/call (EU Act)",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Execute Request",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "74ms / 200 OK / { /   \"jsonrpc\": \"2.0\", /   \"id\": 5, /   \"result\": { /     \"content\": [ /       { /         \"text\": \"{\\n  \\\"classified_at\\\": \\\"2026-10-13T12:04:46.208709+00:00\\"
+   },
+   {
+    "button": "Claude Desktop",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Cursor IDE",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "url\": \"https://mcpgate.online/mcp\", /       \"headers\": { /         \"Authorization\": \"Bearer YOUR_CAIN_API_KEY\" /       } /     } /   } / } / \ud83d\udee1\ufe0f The 7-Moat MCPGate Enforcement"
+   },
+   {
+    "button": "Cline / VS Code",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "-sovereign\": { /       \"type\": \"streamable-http\", /       \"endpoint\": \"https://mcpgate.online/mcp\", /       \"headers\": { /         \"X-API-Key\": \"YOUR_CAIN_API_KEY\" /     "
+   },
+   {
+    "button": "Python SDK (@cain.guard)",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "# pip install --index-url https://cainstudio.online/simple cainstudio / # export CAIN_API_KEY=...   (from https://cainstudio.online/console) / import cainstudio /  / @c"
+   },
+   {
+    "button": "cURL / Streamable HTTP",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "curl -X POST https://mcpgate.online/mcp \\ /   -H \"Content-Type: application/json\" \\ /   -H \"Accept: application/json\" \\ /   -d '{ /     \"jsonrpc\": \"2.0\", /     \"id\": 1, /  "
+   },
+   {
+    "button": "Server-Sent Events (SSE)",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "# Open persistent Server-Sent Events stream for agent tool execution / curl -N -H \"Accept: text/event-stream\" \\ /   https://mcpgate.online/mcp / \ud83d\udee1\ufe0f The 7-Moat MCPGate"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/mcpsecurityscanner",
+  "final_url": "https://cainstudio.online/mcpsecurityscanner",
+  "buttons": [
+   {
+    "button": "Prompt Injection Attack",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Unconstrained Shell Tool",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Leaked API Key",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Clean Math Tool",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Analyze Tool Definition",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "CLEAN / LOW RISK (0/100) / { /   \"findings\": [], /   \"finding_count\": 0, /   \"risk_score\": 0, /   \"risk_level\": \"low\", /   \"scanned_at\": \"2026-10-13T12:05:27.998527+00:00\","
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://clawx.click/killswitch",
+  "final_url": "https://clawx.click/killswitch",
+  "buttons": [
+   {
+    "button": "Trigger 50MB Export",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 2,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://clawx.click/skills",
+  "final_url": "https://clawx.click/skills",
+  "buttons": [
+   {
+    "button": "Test Cryptographic Isolation",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://clawx.click/unified",
+  "final_url": "https://clawx.click/unified",
+  "buttons": [],
+  "page_errors": []
+ },
+ {
+  "url": "https://clawx.click/formal",
+  "final_url": "https://clawx.click/formal",
+  "buttons": [
+   {
+    "button": "TLA\u207a Specification Models",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "PBFT Cluster Configurations",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Live Multi-Region Byzantine Fault Tolerant Topology /  / Every consequential decision is committed across independent validator hosts in Atlanta, Los Angeles, Miami"
+   },
+   {
+    "button": "Proof: Self-Healing Trajectories",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Auditable Source Proof: Self-Healing Trajectory Engine (Agent-MPC) /  / Formal Invariant: Self-healing operations NEVER expand an agent's authority scope. Under the"
+   },
+   {
+    "button": "Proof: Neural Governance",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Neural Governance & Dynamic Trust Engine /  / Core Doctrine: Trust state is strictly evidence-derived; it is NEVER derived from LLM opinion or model self-reports. /  / "
+   }
+  ],
+  "page_errors": [
+   "log: Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-BtFkuTJeZ",
+   "log: Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-BtFkuTJeZ",
+   "log: Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-uIe/1UNuj"
+  ]
+ },
+ {
+  "url": "https://clawx.click/trust-center",
+  "final_url": "https://clawx.click/trust-center",
+  "buttons": [],
+  "page_errors": []
+ }
+]

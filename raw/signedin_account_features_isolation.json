@@ -1,0 +1,168 @@
+{
+ "site": "cainstudio.online",
+ "at": "2026-10-13T11:33:47.224Z",
+ "results": [
+  {
+   "name": "me returns own account",
+   "result": "PASS",
+   "detail": {
+    "s": 200
+   }
+  },
+  {
+   "name": "me without token is refused",
+   "result": "PASS",
+   "detail": {
+    "s": 401
+   }
+  },
+  {
+   "name": "me with forged token is refused",
+   "result": "PASS",
+   "detail": {
+    "s": 401
+   }
+  },
+  {
+   "name": "profile edit saves and shows on the public profile",
+   "result": "PASS",
+   "detail": {
+    "put": 200,
+    "get": 200
+   }
+  },
+  {
+   "name": "recovery-code status",
+   "result": "PASS",
+   "detail": {
+    "s": 200,
+    "j": {
+     "remaining": 10,
+     "low": false,
+     "regenerate": "POST /accounts/recovery-codes/regenerate"
+    }
+   }
+  },
+  {
+   "name": "email-status says honestly whether mail is delivered",
+   "result": "PASS",
+   "detail": {
+    "s": 200,
+    "j": {
+     "mode": "console",
+     "can_deliver": false,
+     "host": null,
+     "from": null,
+     "note": "No SMTP credential is configured, so links are written to this service's logs instead of being emailed. The flows work end to end; the delivery step does not. Set SMTP_HOST, SMTP_USERNAME and SMTP_PASSWORD to turn it on -- no code change is needed."
+    }
+   }
+  },
+  {
+   "name": "verify-email resend answers clearly (no SMTP)",
+   "result": "PASS",
+   "detail": {
+    "s": 422,
+    "j": {
+     "detail": [
+      {
+       "type": "missing",
+       "loc": [
+        "body",
+        "email"
+       ],
+       "msg": "Field required",
+       "input": {}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "create a work",
+   "result": "PASS",
+   "detail": {
+    "s": 200
+   }
+  },
+  {
+   "name": "another account cannot edit A's work",
+   "result": "PASS",
+   "detail": {
+    "s": 403
+   }
+  },
+  {
+   "name": "another account cannot delete A's work",
+   "result": "PASS",
+   "detail": {
+    "s": 403
+   }
+  },
+  {
+   "name": "A's work is unchanged after B's attempts",
+   "result": "PASS",
+   "detail": {
+    "s": 200
+   }
+  },
+  {
+   "name": "B can comment on A's work",
+   "result": "PASS",
+   "detail": {
+    "s": 200
+   }
+  },
+  {
+   "name": "work owner can moderate (delete) B's comment",
+   "result": "PASS",
+   "detail": {
+    "s": 200,
+    "note": "403 = only the comment author may delete"
+   }
+  },
+  {
+   "name": "send a message",
+   "result": "PASS",
+   "detail": {
+    "s": 200
+   }
+  },
+  {
+   "name": "recipient sees it in the inbox",
+   "result": "PASS",
+   "detail": {
+    "s": 200
+   }
+  },
+  {
+   "name": "messaging yourself is refused clearly",
+   "result": "PASS",
+   "detail": {
+    "s": 422
+   }
+  },
+  {
+   "name": "a third account cannot read A<->B's thread",
+   "result": "PASS",
+   "detail": {
+    "s": 200
+   }
+  },
+  {
+   "name": "follow, listed as follower, unfollow",
+   "result": "PASS",
+   "detail": {
+    "follow": 200,
+    "listed": true,
+    "unfollow": 200
+   }
+  },
+  {
+   "name": "owner deletes own work (cleanup)",
+   "result": "PASS",
+   "detail": {
+    "s": 200
+   }
+  }
+ ]
+}

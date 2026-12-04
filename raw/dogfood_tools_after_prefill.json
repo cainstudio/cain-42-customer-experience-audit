@@ -1,0 +1,59 @@
+[
+ {
+  "url": "https://cainstudio.online/guard",
+  "final_url": "https://cainstudio.online/guard",
+  "buttons": [
+   {
+    "button": "Hallucination Check",
+    "click": "clicked",
+    "page_changed": false,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": ""
+   },
+   {
+    "button": "Check Self-Consistency",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 1,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "ALLOW Hallucination risk: high (disagreement=0.9183) / { /   \"score_id\": \"hg_1791892812424_a61192eea0e1e40f\", /   \"disagreement_score\": 0.9183, /   \"mean_pairwise_simil"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/context",
+  "final_url": "https://cainstudio.online/context",
+  "buttons": [
+   {
+    "button": "Audit Context",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 2,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "1 / CONTEXT AUDITS / 96% / AVG HEALTH / 1 / MEMORY ITEMS / 80% / AVG TRUST / Context Tools / Context Health / Memory Integrity /  / Audit an agent's live context window for health issu"
+   }
+  ],
+  "page_errors": []
+ },
+ {
+  "url": "https://cainstudio.online/eval",
+  "final_url": "https://cainstudio.online/eval",
+  "buttons": [
+   {
+    "button": "Contamination Scan",
+    "click": "clicked",
+    "page_changed": true,
+    "requests": 0,
+    "failed": [],
+    "js_errors": [],
+    "new_text": "Scan for benchmark contamination using membership-inference style probing. Compares benchmark vs control set overlap. /  / Scan Contamination / TrajectoryGate /  / Determ"
+   }
+  ],
+  "page_errors": []
+ }
+]

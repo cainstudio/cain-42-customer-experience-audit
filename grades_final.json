@@ -1,0 +1,102 @@
+{
+ "CS": {
+  "pages": 91,
+  "journeys": 24,
+  "journeys_scored": 23,
+  "journey_coverage_pct": 96,
+  "components": {
+   "journeys": 89.0,
+   "functionality": 99.0,
+   "reliability": 95.0,
+   "accessibility": 95.1,
+   "security": 85
+  },
+  "weighted": 92.4,
+  "after_caps": 89,
+  "grade": "B+",
+  "strict_cap_82": {
+   "score": 82,
+   "grade": "B-"
+  },
+  "critical_journey_fail": [
+   "JRN-ACT-04"
+  ],
+  "critical_journey_blocked": [],
+  "status": "FINAL"
+ },
+ "MP": {
+  "pages": 30,
+  "journeys": 22,
+  "journeys_scored": 21,
+  "journey_coverage_pct": 95,
+  "components": {
+   "journeys": 88.3,
+   "functionality": 99.1,
+   "reliability": 100.0,
+   "accessibility": 97.2,
+   "security": 85
+  },
+  "weighted": 93.2,
+  "after_caps": 89,
+  "grade": "B+",
+  "strict_cap_82": {
+   "score": 82,
+   "grade": "B-"
+  },
+  "critical_journey_fail": [
+   "JRN-ACT-04"
+  ],
+  "critical_journey_blocked": [],
+  "status": "FINAL"
+ },
+ "CX": {
+  "pages": 15,
+  "journeys": 15,
+  "journeys_scored": 15,
+  "journey_coverage_pct": 100,
+  "components": {
+   "journeys": 88.3,
+   "functionality": 95.2,
+   "reliability": 100.0,
+   "accessibility": 90.2,
+   "security": 95
+  },
+  "weighted": 93.0,
+  "after_caps": 89,
+  "grade": "B+",
+  "strict_cap_82": {
+   "score": 82,
+   "grade": "B-"
+  },
+  "critical_journey_fail": [
+   "JRN-ACT-04"
+  ],
+  "critical_journey_blocked": [],
+  "status": "FINAL"
+ },
+ "CROSS": {
+  "journeys": [
+   "JRN-DISC-01",
+   "JRN-DISC-02",
+   "JRN-DISC-03",
+   "JRN-EVAL-03",
+   "JRN-EVAL-04",
+   "JRN-ACT-02",
+   "JRN-ACT-03",
+   "JRN-ACT-04",
+   "JRN-REC-01",
+   "JRN-SUP-01",
+   "JRN-PROOF-01",
+   "JRN-MOB-01",
+   "JRN-AUD-01"
+  ],
+  "score": 89.6,
+  "grade": "B+"
+ },
+ "ECOSYSTEM": {
+  "score": 89.0,
+  "grade": "B+",
+  "method": "50% mean of sites + 50% worst site",
+  "status": "PROVISIONAL"
+ }
+}

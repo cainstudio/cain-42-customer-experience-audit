@@ -1,0 +1,318 @@
+{
+ "site": "cainstudio.online",
+ "at": "2026-10-13T12:09:22.645Z",
+ "results": [
+  {
+   "name": "tour step 1 Run",
+   "added": [
+    "✓",
+    "Created ak_291497856fb09fb9 (key agt_388c1b…, never stored by this page).",
+    "Again"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "tour step 2 Run",
+   "added": [
+    "4/4 · #31,725"
+   ],
+   "err": "TimeoutError: locator.click: Timeout 7000ms exceeded.",
+   "events": []
+  },
+  {
+   "name": "tour step 3 Run",
+   "added": [
+    "api 52 ms",
+    "4/4 · #31,726"
+   ],
+   "err": "TimeoutError: locator.click: Timeout 7000ms exceeded.",
+   "events": []
+  },
+  {
+   "name": "tour step 4 Run",
+   "added": [
+    "api 71 ms",
+    "4/4 · #31,730"
+   ],
+   "err": "TimeoutError: locator.click: Timeout 7000ms exceeded.",
+   "events": []
+  },
+  {
+   "name": "tour step 5 Run",
+   "added": [
+    "api 108 ms",
+    "4/4 · #31,732"
+   ],
+   "err": "TimeoutError: locator.click: Timeout 7000ms exceeded.",
+   "events": []
+  },
+  {
+   "name": "tour step 6 Run",
+   "added": [
+    "4/4 · #31,733"
+   ],
+   "err": "TimeoutError: locator.click: Timeout 7000ms exceeded.",
+   "events": []
+  },
+  {
+   "name": "playground: Run decision",
+   "added": [
+    "8",
+    "api 109 ms",
+    "4/4 · #31,735",
+    "265 ms round trip · recorded fd_ac5f34f0d4ad4d77a977f6dd",
+    "IDENTITY"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "playground: curl snippet",
+   "added": [],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "playground: Python snippet",
+   "added": [
+    "import os, requests",
+    "r = requests.post(",
+    "\"https://cainstudio.online/fabric/decisions\",",
+    "headers={\"X-API-Key\": os.environ[\"CAIN_API_KEY\"]},",
+    "json={"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "playground: JavaScript snippet",
+   "added": [
+    "const r = await fetch(\"https://cainstudio.online/fabric/decisions\", {",
+    "method: \"POST\",",
+    "headers: { \"X-API-Key\": process.env.CAIN_API_KEY, \"Content-Type\": \"application/json\" },",
+    "body: JSON.stringify({",
+    "\"record\": true"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "keys: Reveal",
+   "added": [
+    "api 108 ms",
+    "4/4 · #31,737",
+    "[key]"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "keys: Copy",
+   "added": [
+    "API key copied"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "agents: Register \"ui-probe\"",
+   "added": [
+    "ui-probe\tagent\tactive\turn:cain:principal:agent:1c82e24396bb45f5a8834016\tRevoke",
+    "Registered ui-probe"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "agents: Revoke first agent",
+   "added": [
+    "4/4 · #31,738",
+    "ui-probe\tagent\trevoked\turn:cain:principal:agent:1c82e24396bb45f5a8834016",
+    "Revoked"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "approvals: Deny one (of 8)",
+   "added": [
+    "a principal cannot approve its own request. Approval exists to put a second party in the path; self-approval removes the control while leaving an audi"
+   ],
+   "err": null,
+   "events": [
+    "http: 403 POST /fabric/approvals/ap_fe04a38e98864ab7828fa2b1/deny",
+    "console: Failed to load resource: the server responded with a status of 403 ()"
+   ]
+  },
+  {
+   "name": "approvals: Approve one",
+   "added": [],
+   "err": "TimeoutError: locator.click: Timeout 7000ms exceeded.",
+   "events": []
+  },
+  {
+   "name": "approvals: rows left",
+   "added": [
+    "8"
+   ]
+  },
+  {
+   "name": "kill: HALT ALL AGENTS",
+   "added": [
+    "api 109 ms",
+    "4/4 · #31,743",
+    "Kill switch engaged.",
+    "CX audit UI test",
+    "Review"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "kill: release",
+   "added": [
+    "Agents are running",
+    "NORMAL",
+    "Reason (required — whoever finds this later reads it)",
+    "HALT ALL AGENTS",
+    "released\t\t2026-10-13T12:08:05+00:00"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "hooks: Add endpoint with empty URL",
+   "added": [
+    "Request failed (422)"
+   ],
+   "err": null,
+   "events": [
+    "http: 422 POST /fabric/webhooks",
+    "console: Failed to load resource: the server responded with a status of 422 ()"
+   ]
+  },
+  {
+   "name": "hooks: Add endpoint http://127.0.0.1 (must be refused)",
+   "added": [
+    "4/4 · #31,746",
+    "reconnecting",
+    "refusing to deliver to 127.0.0.1 (127.0.0.1): loopback addresses are this server itself. This restriction exists because a webhook is a request this s"
+   ],
+   "err": null,
+   "events": [
+    "console: Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR",
+    "http: 400 POST /fabric/webhooks",
+    "console: Failed to load resource: the server responded with a status of 400 ()"
+   ]
+  },
+  {
+   "name": "tools: Which rule decides?",
+   "added": [
+    "Saved rules",
+    "no opinion",
+    "Decided by",
+    "nothing — no rule matched",
+    "Rules checked"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "tools: Full dry-run decision",
+   "added": [
+    "4/4 · #31,747",
+    "Verdict",
+    "REQUIRE APPROVAL dry run · enforce",
+    "Policy stage",
+    "OPA allow"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "tools: Add rule (require approval on /tools/payments/*)",
+   "added": [
+    "a rule must match something: set a path, service, agent or condition (to change what happens when nothing matches, set the default instead)"
+   ],
+   "err": null,
+   "events": [
+    "http: 400 POST /fabric/tool-rules",
+    "console: Failed to load resource: the server responded with a status of 400 ()"
+   ]
+  },
+  {
+   "name": "tools: delete the temp rule",
+   "added": [
+    "api 109 ms",
+    "4/4 · #31,749"
+   ],
+   "err": "TimeoutError: locator.click: Timeout 7000ms exceeded.",
+   "events": []
+  },
+  {
+   "name": "cluster: Verify latest",
+   "added": [
+    "4/4 · #31,751",
+    "#31,752",
+    "cain-mr-node-1 · primary · 38.3 ms",
+    "state e381b1826b…",
+    "#31,752"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "live: filter",
+   "added": [
+    "api 108 ms",
+    "4/4 · #31,753"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "qa: search \"password\"",
+   "added": [],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "qa: open first answer",
+   "added": [
+    "POST /accounts/reset-password/recovery-code {username_or_email, recovery_code, new_password} plus the human check; codes are single-use, stored hashed",
+    "Ask the Teacher about this →"
+   ],
+   "err": null,
+   "events": []
+  },
+  {
+   "name": "api: filter \"memory\"",
+   "added": [],
+   "err": null,
+   "events": []
+  }
+ ],
+ "dialogs": [
+  {
+   "where": "tour step 1 Run",
+   "type": "confirm",
+   "msg": "Create a real agent key named \"tour-agent\" in this workspace? The last step revokes it."
+  },
+  {
+   "where": "agents: Revoke first agent",
+   "type": "confirm",
+   "msg": "Revoke this principal? Every action it attempts will be denied."
+  },
+  {
+   "where": "approvals: Deny one (of 8)",
+   "type": "prompt",
+   "msg": "Note for the audit trail (optional):"
+  },
+  {
+   "where": "kill: HALT ALL AGENTS",
+   "type": "confirm",
+   "msg": "Halt every action for every agent in this workspace?"
+  }
+ ]
+}

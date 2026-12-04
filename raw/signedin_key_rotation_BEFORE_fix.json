@@ -1,0 +1,29 @@
+[
+ [
+  "account with current key",
+  200
+ ],
+ [
+  "rotate key",
+  200,
+  "new key returned"
+ ],
+ [
+  "OLD key refused after rotation",
+  200,
+  "after ~25s"
+ ],
+ [
+  "NEW key works",
+  200
+ ],
+ [
+  "OLD key cannot ask for a decision",
+  402
+ ],
+ [
+  "NEW key can ask for a decision",
+  200,
+  "REQUIRE_APPROVAL"
+ ]
+]

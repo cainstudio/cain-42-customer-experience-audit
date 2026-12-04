@@ -1,0 +1,18 @@
+2026-10-13T11:05:38Z
+agentscore root=302>https://mcpgate.online/products/agentscore health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+chat root=302>https://mcpgate.online/products/chat health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+citegate root=302>https://mcpgate.online/products/citegate health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+driftguard root=302>https://mcpgate.online/products/driftguard health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+fairgate root=302>https://mcpgate.online/products/fairgate health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+flowgate root=302>https://mcpgate.online/products/flowgate health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+hubgate root=302>https://mcpgate.online/products/hubgate health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+leakguard root=302>https://mcpgate.online/products/leakguard health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+liftgate root=302>https://mcpgate.online/products/liftgate health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+mcpiverse root=302>https://mcpgate.online/products/mcpiverse health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+mcpwatch root=302>https://mcpgate.online/products/mcpwatch health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+meshrouter root=302>https://mcpgate.online/products/meshrouter health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+probegate root=302>https://mcpgate.online/products/probegate health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+quorumseal root=302>https://mcpgate.online/products/quorumseal health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+toolwarden root=302>https://mcpgate.online/products/toolwarden health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+trustledger root=302>https://mcpgate.online/products/trustledger health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF
+usageledger root=302>https://mcpgate.online/products/usageledger health=200 tools/list=39 unauth_unknown_tool_call=-32042 CAIN trifecta guard DENY 'cx_audit_nonexistent_tool': UNPROF

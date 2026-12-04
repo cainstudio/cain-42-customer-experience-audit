@@ -1,0 +1,11 @@
+========================================================================
+CAIN-42 AUDITOR KIT — INITIAL EVIDENCE VERDICT (integrity only)
+========================================================================
+Archive SHA-256 : 3e70be5e6f5784aea63c3eaf33dbe161479222f1758fb95de0e82e6cd582c85d
+Kit version     : 8.3.2   source commit: 8094f100d32ff7ba497671827e67a7538f0f59b8
+Trust anchor    : d0f5f17ca2be05600042f4dd336b8e9a55f58ef14c83dc717f13bfb85e0afa20
+Checks          : {'PASS': 56, 'FAIL': 0, 'WARN': 0, 'SKIP': 0}
+Platform status (as the PUBLISHER recorded it): production_ready=False RELEASE_GATE_BLOCKED
+------------------------------------------------------------------------
+VERDICT: PASS_INTEGRITY  (exit 0)  in 2.2753s
+This is NOT an audit and NOT a production-readiness decision. See does_not_prove in --json output.
